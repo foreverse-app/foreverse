@@ -1,0 +1,31 @@
+name: Feature Request
+description: Suggest a new capability for Foreverse or a new free browser tool on /labs
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Feature Area
+      options:
+        - AI Novel Reader / Branching / VN Mode
+        - SillyTavern Roleplay / Cards / Lorebooks / Group Chat
+        - AI Companion
+        - Agent Workspace / Skills / MCP
+        - BYOK Providers & Models
+        - Free Browser Web Tools (/labs)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What workflow or problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+    validations:
+      required: true

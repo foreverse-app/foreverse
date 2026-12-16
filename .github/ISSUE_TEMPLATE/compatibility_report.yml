@@ -1,0 +1,42 @@
+name: SillyTavern Card / Lorebook / Preset Compatibility Report
+description: Report an import or rendering difference for a character card, worldbook, regex, or preset
+title: "[Compatibility]: "
+labels: ["compatibility"]
+body:
+  - type: dropdown
+    id: format
+    attributes:
+      label: Asset Format
+      options:
+        - Character Card PNG (chara / ccv3)
+        - Character Card JSON (v1 / v2 / v3)
+        - Character Card .charx ZIP
+        - Worldbook / Lorebook JSON
+        - Regex Script Set
+        - Prompt Preset JSON
+        - Quick Reply / STscript
+        - Group Chat JSON
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android
+        - iOS
+        - Web Tool (/labs)
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected vs Actual Behavior
+      description: How does SillyTavern handle this file vs what happened in Foreverse?
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Minimal Reproducible Sample (Optional)
+      description: Paste a minimal redacted JSON snippet or describe the card structure. Never include API keys.

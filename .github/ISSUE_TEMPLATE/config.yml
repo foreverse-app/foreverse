@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Official Documentation & 24 Step-by-Step Guides
+    url: https://foreverse.app/docs
+    about: Setup tutorials, BYOK troubleshooting, SillyTavern migration, and 268 indexed features.
+  - name: Free Browser-Local Web Tools (/labs)
+    url: https://foreverse.app/labs
+    about: 80+ free tools for character cards, lorebooks, presets, EPUBs, and BYOK cost estimation.
+  - name: Support Email
+    url: mailto:support@foreverse.app
+    about: Account, billing, or private support inquiries.
