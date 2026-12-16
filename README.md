@@ -19,7 +19,7 @@
 
 <p>
   <a href="README.md"><img src="https://img.shields.io/badge/Lang-English-111827?style=flat-square" alt="English" /></a>
-  <a href="README_CN.md"><img src="https://img.shields.io/badge/语言-简体中文-B91C1C?style=flat-square" alt="简体中文" /></a>
+  <a href="README_CN.md"><img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-B91C1C?style=flat-square" alt="简体中文" /></a>
   <a href="docs/FEATURES.md"><img src="https://img.shields.io/badge/Features-9%20Modules%20%C2%B7%20268%20Items-4F46E5?style=flat-square" alt="Full Feature Catalog" /></a>
   <a href="docs/SILLYTAVERN-COMPATIBILITY.md"><img src="https://img.shields.io/badge/SillyTavern-Compatibility%20Matrix-0F766E?style=flat-square" alt="SillyTavern Compatibility" /></a>
 </p>
@@ -32,7 +32,7 @@
 
 <p>
   <a href="https://github.com/foreverse-app/foreverse/releases"><img src="https://img.shields.io/github/v/release/foreverse-app/foreverse?style=flat-square&color=2563EB" alt="Latest Release" /></a>
-  <a href="https://github.com/foreverse-app/foreverse/stargazers"><img src="https://img.shields.io/github/stars/foreverse-app/foreverse?style=flat-square&color=F59E0B" alt="GitHub Stars" /></a>
+  <a href="https://github.com/foreverse-app/foreverse"><img src="https://img.shields.io/github/stars/foreverse-app/foreverse?style=flat-square&color=F59E0B" alt="GitHub Stars" /></a>
   <a href="https://foreverse.app/byok/providers"><img src="https://img.shields.io/badge/BYOK-62%2B%20Providers-059669?style=flat-square" alt="62+ BYOK Providers" /></a>
   <a href="https://foreverse.app/labs"><img src="https://img.shields.io/badge/Free%20Web%20Tools-80%2B%20Local%20Tools-0F766E?style=flat-square" alt="80+ Free Browser Tools" /></a>
   <a href="https://x.com/foreversesup"><img src="https://img.shields.io/badge/X-@foreversesup-000000?style=flat-square&logo=x&logoColor=white" alt="X @foreversesup" /></a>

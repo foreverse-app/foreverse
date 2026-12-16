@@ -18,23 +18,23 @@
 </p>
 
 <p>
-  <a href="README_CN.md"><img src="https://img.shields.io/badge/语言-简体中文-B91C1C?style=flat-square" alt="简体中文" /></a>
+  <a href="README_CN.md"><img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-B91C1C?style=flat-square" alt="简体中文" /></a>
   <a href="README.md"><img src="https://img.shields.io/badge/Lang-English-111827?style=flat-square" alt="English" /></a>
-  <a href="docs/FEATURES.md"><img src="https://img.shields.io/badge/完整功能-9%20大模块%20%C2%B7%20268%20项-4F46E5?style=flat-square" alt="完整功能清单" /></a>
-  <a href="docs/SILLYTAVERN-COMPATIBILITY.md"><img src="https://img.shields.io/badge/酒馆兼容-SillyTavern%20对照矩阵-0F766E?style=flat-square" alt="酒馆兼容矩阵" /></a>
+  <a href="docs/FEATURES.md"><img src="https://img.shields.io/badge/%E5%AE%8C%E6%95%B4%E5%8A%9F%E8%83%BD-9%20%E5%A4%A7%E6%A8%A1%E5%9D%97%20%C2%B7%20268%20%E9%A1%B9-4F46E5?style=flat-square" alt="完整功能清单" /></a>
+  <a href="docs/SILLYTAVERN-COMPATIBILITY.md"><img src="https://img.shields.io/badge/%E9%85%92%E9%A6%86%E5%85%BC%E5%AE%B9-SillyTavern%20%E5%AF%B9%E7%85%A7%E7%9F%A9%E9%98%B5-0F766E?style=flat-square" alt="酒馆兼容矩阵" /></a>
 </p>
 
 <p>
-  <a href="https://foreverse.cn/download"><img src="https://img.shields.io/badge/安卓官方直装-APK%20v1.1.5-2563EB?style=for-the-badge&logo=android&logoColor=white" alt="安卓官方直装 APK" /></a>
+  <a href="https://foreverse.cn/download"><img src="https://img.shields.io/badge/%E5%AE%89%E5%8D%93%E5%AE%98%E6%96%B9%E7%9B%B4%E8%A3%85-APK%20v1.1.5-2563EB?style=for-the-badge&logo=android&logoColor=white" alt="安卓官方直装 APK" /></a>
   <a href="https://play.google.com/store/apps/details?id=app.foreverse.android"><img src="https://img.shields.io/badge/Google%20Play-Android-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" /></a>
   <a href="https://apps.apple.com/app/id6791037004"><img src="https://img.shields.io/badge/App%20Store-iPhone%20%26%20iPad-000000?style=for-the-badge&logo=apple&logoColor=white" alt="App Store（海外区）" /></a>
 </p>
 
 <p>
   <a href="https://github.com/foreverse-app/foreverse/releases"><img src="https://img.shields.io/github/v/release/foreverse-app/foreverse?style=flat-square&color=2563EB" alt="最新版本" /></a>
-  <a href="https://github.com/foreverse-app/foreverse/stargazers"><img src="https://img.shields.io/github/stars/foreverse-app/foreverse?style=flat-square&color=F59E0B" alt="GitHub Stars" /></a>
-  <a href="https://foreverse.cn/zh/byok/providers"><img src="https://img.shields.io/badge/BYOK-62%2B%20家供应商-059669?style=flat-square" alt="62+ 家供应商" /></a>
-  <a href="https://foreverse.cn/zh/labs"><img src="https://img.shields.io/badge/免费网页工具-80%2B%20纯本地工具-0F766E?style=flat-square" alt="80+ 免费工具" /></a>
+  <a href="https://github.com/foreverse-app/foreverse"><img src="https://img.shields.io/github/stars/foreverse-app/foreverse?style=flat-square&color=F59E0B" alt="GitHub Stars" /></a>
+  <a href="https://foreverse.cn/zh/byok/providers"><img src="https://img.shields.io/badge/BYOK-62%2B%20%E5%AE%B6%E4%BE%9B%E5%BA%94%E5%95%86-059669?style=flat-square" alt="62+ 家供应商" /></a>
+  <a href="https://foreverse.cn/zh/labs"><img src="https://img.shields.io/badge/%E5%85%8D%E8%B4%B9%E7%BD%91%E9%A1%B5%E5%B7%A5%E5%85%B7-80%2B%20%E7%BA%AF%E6%9C%AC%E5%9C%B0%E5%B7%A5%E5%85%B7-0F766E?style=flat-square" alt="80+ 免费工具" /></a>
   <a href="https://x.com/foreversesup"><img src="https://img.shields.io/badge/X-@foreversesup-000000?style=flat-square&logo=x&logoColor=white" alt="X @foreversesup" /></a>
 </p>
 
