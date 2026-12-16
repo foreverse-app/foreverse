@@ -1,202 +1,358 @@
 <div align="center">
-  <img src="assets/app-icon.png" alt="Foreverse 新梦图标" width="108" height="108" />
 
-  <h1>Foreverse · 新梦</h1>
+<a href="https://foreverse.cn">
+  <img src="assets/hero-banner-zh.jpg" alt="Foreverse · 新梦 — 你的故事，永不落幕。原生 AI 小说续写阅读器、免 Termux 手机酒馆与 AI 伴侣" width="100%" />
+</a>
 
-  <p>
-    <strong>安卓 &amp; iOS 原生 AI 小说阅读续写器 · 手机酒馆（SillyTavern 兼容）客户端 · 长期记忆 AI 伴侣</strong>
-  </p>
+<br />
+<br />
 
-  <p>
-    导入本地 TXT / EPUB 小说无损多分支 AI 续写 · 免 Termux 免服务器直导酒馆角色卡（v1–v3）、世界书、预设、正则与群聊 · 自带 API Key（BYOK，内置 60+ 供应商零加价）· 无月费订阅
-  </p>
+<img src="assets/app-icon.png" alt="Foreverse 新梦图标" width="84" height="84" />
 
-  <p>
-    <a href="README.md">English</a> ·
-    <a href="README_CN.md"><strong>简体中文</strong></a> ·
-    <a href="docs/FEATURES.md">9 大模块完整功能清单</a> ·
-    <a href="docs/SILLYTAVERN-COMPATIBILITY.md">SillyTavern 兼容矩阵</a>
-  </p>
+<h1>Foreverse · 新梦</h1>
 
-  <p>
-    <a href="https://foreverse.cn/download"><img src="https://img.shields.io/badge/官网安卓直装-APK%20v1.1.5-2563EB?style=for-the-badge&logo=android&logoColor=white" alt="大陆官网安卓 APK 下载" /></a>
-    <a href="https://play.google.com/store/apps/details?id=app.foreverse.android"><img src="https://img.shields.io/badge/Google%20Play-Android-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play 下载" /></a>
-    <a href="https://apps.apple.com/app/id6791037004"><img src="https://img.shields.io/badge/App%20Store-海外区%20iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="App Store 下载" /></a>
-  </p>
+<p>
+  <strong>原生 AI 分支小说阅读器 · 免 Termux 手机酒馆客户端 · 长期记忆 AI 伴侣</strong>
+  <br />
+  <sub>Android &amp; iOS · 数据本地优先 · BYOK 62+ 家供应商直连零加价 · 零月费订阅</sub>
+</p>
 
-  <p>
-    <a href="https://foreverse.cn"><img src="https://img.shields.io/badge/中文官网-foreverse.cn-1E293B?style=flat-square" alt="中文官网" /></a>
-    <a href="https://foreverse.cn/zh/labs"><img src="https://img.shields.io/badge/免费网页工具-70%2B%20本地零上传-0F766E?style=flat-square" alt="免费网页小工具" /></a>
-    <a href="https://foreverse.cn/zh/research/fiction-bench"><img src="https://img.shields.io/badge/开源评测-小说续写榜-7C3AED?style=flat-square" alt="小说续写评测" /></a>
-    <a href="https://foreverse.cn/zh/docs"><img src="https://img.shields.io/badge/使用教程-24篇指南%20%26%20268项功能-475569?style=flat-square" alt="使用教程" /></a>
-    <a href="https://x.com/foreversesup"><img src="https://img.shields.io/badge/X-@foreversesup-000000?style=flat-square&logo=x&logoColor=white" alt="X 官方号" /></a>
-  </p>
+<p>
+  <a href="README_CN.md"><img src="https://img.shields.io/badge/语言-简体中文-B91C1C?style=flat-square" alt="简体中文" /></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/Lang-English-111827?style=flat-square" alt="English" /></a>
+  <a href="docs/FEATURES.md"><img src="https://img.shields.io/badge/完整功能-9%20大模块%20%C2%B7%20268%20项-4F46E5?style=flat-square" alt="完整功能清单" /></a>
+  <a href="docs/SILLYTAVERN-COMPATIBILITY.md"><img src="https://img.shields.io/badge/酒馆兼容-SillyTavern%20对照矩阵-0F766E?style=flat-square" alt="酒馆兼容矩阵" /></a>
+</p>
+
+<p>
+  <a href="https://foreverse.cn/download"><img src="https://img.shields.io/badge/安卓官方直装-APK%20v1.1.5-2563EB?style=for-the-badge&logo=android&logoColor=white" alt="安卓官方直装 APK" /></a>
+  <a href="https://play.google.com/store/apps/details?id=app.foreverse.android"><img src="https://img.shields.io/badge/Google%20Play-Android-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" /></a>
+  <a href="https://apps.apple.com/app/id6791037004"><img src="https://img.shields.io/badge/App%20Store-iPhone%20%26%20iPad-000000?style=for-the-badge&logo=apple&logoColor=white" alt="App Store（海外区）" /></a>
+</p>
+
+<p>
+  <a href="https://github.com/foreverse-app/foreverse/releases"><img src="https://img.shields.io/github/v/release/foreverse-app/foreverse?style=flat-square&color=2563EB" alt="最新版本" /></a>
+  <a href="https://github.com/foreverse-app/foreverse/stargazers"><img src="https://img.shields.io/github/stars/foreverse-app/foreverse?style=flat-square&color=F59E0B" alt="GitHub Stars" /></a>
+  <a href="https://foreverse.cn/zh/byok/providers"><img src="https://img.shields.io/badge/BYOK-62%2B%20家供应商-059669?style=flat-square" alt="62+ 家供应商" /></a>
+  <a href="https://foreverse.cn/zh/labs"><img src="https://img.shields.io/badge/免费网页工具-80%2B%20纯本地工具-0F766E?style=flat-square" alt="80+ 免费工具" /></a>
+  <a href="https://x.com/foreversesup"><img src="https://img.shields.io/badge/X-@foreversesup-000000?style=flat-square&logo=x&logoColor=white" alt="X @foreversesup" /></a>
+</p>
+
+<p>
+  <a href="#界面与功能一览">实机一览</a> ·
+  <a href="#核心对比">方案对比</a> ·
+  <a href="#本地优先架构">架构说明</a> ·
+  <a href="#六大核心模块">六大模块</a> ·
+  <a href="#sillytavern-酒馆格式兼容表">酒馆兼容表</a> ·
+  <a href="#80-款免费浏览器本地工具foreversecnzhlabs">免费网页工具</a> ·
+  <a href="#价格与下载">价格与下载</a> ·
+  <a href="#开源生态项目">开源生态</a>
+</p>
+
 </div>
 
 ---
 
-> **仓库说明**：本仓库是 **Foreverse（新梦）** 的官方产品主页、版本发布日志、SillyTavern 兼容状态矩阵、中文/英文文档导航与公开问题反馈中心。客户端主程序闭源；我们配套的角色卡创作技能包、角色卡/世界书诊断工具库、小说续写提示词包、中文去 AI 味规则集、评测数据与行业清单均在 [`foreverse-app`](https://github.com/foreverse-app) 和 [`foreverseapp`](https://github.com/foreverseapp) 下开源。
->
-> *免责声明：Foreverse 是独立开发的原生移动应用，兼容 SillyTavern（酒馆）数据格式（`chara_card` v1–v3、世界书、正则、预设、快速回复），与 SillyTavern 官方项目无隶属或背书关系。*
+## 界面与功能一览
 
----
+### 一款原生 App 打通「AI 分支小说阅读」与「原生手机酒馆」
 
-## 核心界面一览
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/feature-branching.jpg" alt="多分支 AI 小说续写" width="280" /><br />
+      <strong>无损多分支小说续写</strong><br />
+      <sub>导入 TXT / EPUB 任意段落划词续写与分叉，原文一字不改</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/feature-book-cast.jpg" alt="防剧透书内角色聊天" width="280" /><br />
+      <strong>防剧透书内角色对话</strong><br />
+      <sub>读到哪章聊到哪章，角色记忆严格止步于你当前的阅读进度</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/feature-agent.jpg" alt="内置书架 Agent 工作台" width="280" /><br />
+      <strong>内置 Agent 工作台</strong><br />
+      <sub>读剧情、建人物档案、改世界书、画插图，每步操作透明可撤回</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/feature-tavern-cards.jpg" alt="免 Termux 导入酒馆角色卡" width="280" /><br />
+      <strong>免 Termux 手机酒馆导卡</strong><br />
+      <sub>原生导入 PNG / JSON / <code>.charx</code> 角色卡、世界书、正则与预设</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/feature-roleplay.jpg" alt="酒馆角色扮演与回复灵感" width="280" /><br />
+      <strong>沉浸式角色扮演与灵感</strong><br />
+      <sub>多开刷回复、长记忆压缩、剧情选项、快捷指令与状态栏追踪</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/feature-companion.jpg" alt="长期记忆 AI 伴侣" width="280" /><br />
+      <strong>长期记忆 AI 伴侣</strong><br />
+      <sub>本地可编辑记忆文件、主动发消息、实时语音通话与伴侣相册</sub>
+    </td>
+  </tr>
+</table>
+
+### VN 视觉小说剧场、HTML 状态栏与多风格美化皮肤
 
 <table>
   <tr>
     <td align="center" width="25%">
-      <img src="assets/feature-branching.jpg" alt="多分支 AI 小说续写" width="210" /><br />
-      <sub><strong>多分支 AI 续写</strong><br />任意段落生成剧情选项并分叉，绝不覆盖原文</sub>
+      <img src="assets/ui-vn-theater.jpg" alt="VN 视觉小说剧场" width="215" /><br />
+      <strong>VN 视觉小说剧场</strong><br />
+      <sub>小说章节或酒馆对话一键切全屏立绘演出与选项分支</sub>
     </td>
     <td align="center" width="25%">
-      <img src="assets/feature-book-cast.jpg" alt="书内防剧透角色聊" width="210" /><br />
-      <sub><strong>防剧透书内角色聊</strong><br />角色记忆严格停在你当前读到的章节进度</sub>
+      <img src="assets/ui-beautify-statusbar.jpg" alt="HTML 状态栏与剧情选项卡片" width="215" /><br />
+      <strong>HTML 状态栏与选项卡</strong><br />
+      <sub>原生渲染正则/HTML 状态面板、旁白批注与可点剧情分支</sub>
     </td>
     <td align="center" width="25%">
-      <img src="assets/feature-tavern-cards.jpg" alt="一键导入酒馆角色卡" width="210" /><br />
-      <sub><strong>原生手机酒馆</strong><br />一键导 PNG / JSON / .charx 角色卡、世界书与正则</sub>
+      <img src="assets/ui-skin-jinmen.jpg" alt="民国档案风角色卡美化皮肤" width="215" /><br />
+      <strong>民国档案 / 文化风皮肤</strong><br />
+      <sub>场记表、眉批、笺条三则等精排版角色卡皮肤随卡导入</sub>
     </td>
     <td align="center" width="25%">
-      <img src="assets/ui-vn-theater.jpg" alt="VN 视觉小说剧场模式" width="210" /><br />
-      <sub><strong>VN 剧场模式</strong><br />小说与角色聊天一键切全屏立绘视觉小说演出</sub>
+      <img src="assets/ui-skin-y2k.jpg" alt="Y2K 复古窗口美化皮肤" width="215" /><br />
+      <strong>Y2K / 复古窗口皮肤</strong><br />
+      <sub>聊天内直接渲染窗口化状态卡与自定义主题样式</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>展开查看更多实机画面</strong>（角色扮演对话栏、分支剧情选项卡、书内逐段 AI 插画）</summary>
+<br />
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/ui-roleplay-chat.png" alt="角色扮演对话界面" width="250" /><br />
+      <sub>角色扮演对话：刷回复、语音输入、快捷指令</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/ui-choice-cards.png" alt="阅读器剧情分支选项" width="250" /><br />
+      <sub>小说阅读器内生成的剧情分支选项卡</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/ui-scene-illustration.jpg" alt="书内段落 AI 场景插画" width="250" /><br />
+      <sub>阅读中按段落实时生成的 AI 场景插画</sub>
+    </td>
+  </tr>
+</table>
+</details>
+
+---
+
+## 核心对比
+
+手机玩 AI 角色卡或续写小说，过去往往只能在两条路里二选一：要么在安卓上折腾 Termux / Node.js 跑桌面版酒馆（锁屏容易掉线、iPhone 用不了），要么被锁在闭源月费聊天平台里（模型加价、换平台角色带不走）。
+
+| 核心维度 | **Foreverse（新梦）** | Termux 跑酒馆 | 闭源云端聊天 App *(星野 / 猫箱 / C.AI)* | 纯云端 AI 写作工具 |
+| :--- | :---: | :---: | :---: | :---: |
+| **原生 Android & iOS 客户端** | ✅ 双端原生 | ❌ 仅安卓折腾 | ✅ 手机端 | 🟡 网页为主 |
+| **零 Termux / 零服务器部署** | ✅ 安装即用 | ❌ 需命令行维护 | ✅ 是 | ✅ 是 |
+| **兼容标准酒馆卡（`v1–v3` / `.charx`）** | ✅ 导入与导出 | ✅ 原生支持 | ❌ 闭源无法带走 | ❌ 不支持 |
+| **世界书 / 正则 / 预设 / 快速回复** | ✅ 完整内置 | ✅ 桌面全套 | ❌ 不支持 | 🟡 私有设定库 |
+| **TXT / EPUB 小说阅读 + 无损多分支 + VN 剧场** | ✅ 完整支持 | ❌ 仅聊天 | ❌ 仅聊天 | 🟡 无本地阅读器 |
+| **自带 API Key（62+ 供应商直连零加价）** | ✅ 密钥存本机 | ✅ 直连 | ❌ 绑定平台模型 | ❌ 绑定平台 |
+| **零月费订阅（按量积分 / 一次买断 Pro）** | ✅ 首次送 5,000 积分 | ❌ 必须自配 Key | ❌ 月卡 / 体力 | ❌ 包月订阅 |
+| **整库本地 ZIP 备份与角色卡导出** | ✅ 数据归你所有 | ✅ 本地文件 | ❌ 平台锁死 | 🟡 仅导文本 |
+
+---
+
+## 本地优先架构
+
+你的小说、角色卡、世界书、可编辑记忆文件和 AES 加密后的 API 密钥都保存在手机本地；BYOK 模式下请求**直接从手机发往你选的模型供应商**，不经新梦服务器中转、不收任何加价。
+
+```mermaid
+flowchart LR
+  subgraph Phone["📱 你的手机（Android / iOS · 本地优先）"]
+    Books["📚 TXT / EPUB 小说\n无损多分支续写"]
+    Cards["🎭 酒馆角色卡（v1–v3 / .charx）\n世界书 · 正则 · 预设"]
+    Comp["💬 AI 伴侣\n可编辑本地记忆 · 语音通话"]
+    Agent["🤖 内置 Agent 工作台\n沙箱工具调用 · 版本回滚"]
+    Keys["🔐 系统级加密 API 密钥\n（绝不上传服务器）"]
+  end
+
+  subgraph Providers["⚡ 自由选模型"]
+    BYOK["62+ 家 BYOK 供应商（直连零加价）\nDeepSeek · Claude · Gemini · OpenAI · Kimi · 智谱 · 通义 · 自定义中转"]
+    Credits["可选官方积分渠道\n首次登录送 5,000 积分 · 无月费"]
+  end
+
+  subgraph Export["📦 数据完全归你"]
+    Files["随时导出标准 PNG / JSON 角色卡\n一键整库本地 ZIP 备份与免费恢复"]
+  end
+
+  Books --> Keys
+  Cards --> Keys
+  Comp --> Keys
+  Agent --> Keys
+  Keys -->|"手机直连 HTTPS"| BYOK
+  Phone -.->|"不想配 Key 时可选"| Credits
+  Phone --> Export
+```
+
+---
+
+## 六大核心模块
+
+> **9 大模块 · 268 项功能清单** — 详细说明见 **[docs/FEATURES.md](docs/FEATURES.md)** 或访问 **[官网 268 项功能索引](https://foreverse.cn/zh/docs/feature-index)**。
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📚 1. AI 小说阅读与多分支续写</h3>
+      <ul>
+        <li>导入本地 <strong>TXT / EPUB</strong>（支持批量导入、自动编码与章节识别）、WebDAV / 坚果云同步或局域网 Wi-Fi 传书</li>
+        <li><strong>无损多分支续写</strong>：选中任意段落续写、改写、扩写或生成剧情选项，原文物理不动，可随时切分支对比或回滚</li>
+        <li><strong>VN 视觉小说剧场</strong>：阅读中随时切全屏立绘对话演出，同步当前进度</li>
+        <li><strong>章节自动连载漫画</strong>、段落插画、短场景视频与<strong>按章缓存有声听书 TTS</strong>（0.5×–2.5×）</li>
+        <li><strong>防剧透书内角色聊天</strong>：读到第几章就和第几章的角色聊，绝不提前剧透</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎭 2. 原生 SillyTavern 手机酒馆</h3>
+      <ul>
+        <li>原生导入 <strong>PNG（优先 <code>ccv3</code>）、JSON 与 <code>.charx</code></strong> 角色卡，支持本地文件与社区链接导入</li>
+        <li>完整支持<strong>世界书 / Lorebook</strong>（V3 装饰器、蓝灯常驻/绿灯关键词、次级词、递归扫描与 Token 预算）</li>
+        <li>支持<strong>酒馆预设、正则脚本管线、Quick Reply v2、STscript 子集</strong>、用户人设、多角色群聊与美化皮肤</li>
+        <li><strong>多演出形态</strong>：沉浸扮演、IM 聊天泡泡、聊天剧场、整块输出开关</li>
+        <li><strong>10 项可开关插件中心</strong>：自动上下文压缩、长期记忆、剧情选项、状态栏追踪与回复灵感</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💬 3. 长期记忆 AI 伴侣</h3>
+      <ul>
+        <li>从零创建伴侣或把任意角色卡升级为长期伴侣，<strong>记忆文件存在本地可逐行查看编辑</strong></li>
+        <li><strong>主动发消息</strong>（可设静默时段与开关）与<strong>实时语音通话</strong></li>
+        <li><strong>伴侣相册、自拍、合照</strong>与短舞蹈视频</li>
+        <li><strong>偷看伴侣手机</strong>：角色日记、每日行程与相册动态</li>
+        <li><strong>伴侣自主世界</strong>：动态广场/树洞帖子、可自定义 <strong>NPC 好友</strong>与叙事礼物商城</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 4. 内置 Agent、自定义助手与 MCP</h3>
+      <ul>
+        <li>书架、阅读器、酒馆聊天随时呼出<strong>悬浮球 / Agent 工作台</strong>，让助手帮读章节、建人物卡、改世界书或生图</li>
+        <li><strong>三档权限模式</strong>：只读、每步确认、自动执行</li>
+        <li>所有工具调用与文件修改限定在资产沙箱目录内，带<strong>版本历史与一键回滚</strong></li>
+        <li>支持<strong>自定义助手、模块化技能、MCP 协议接入</strong>，以及带预算上限的可离场长任务</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔑 5. BYOK（62+ 供应商）与请求记录</h3>
+      <ul>
+        <li>出厂预置 <strong>62 家供应商</strong>：DeepSeek、智谱 GLM、Kimi、通义千问、MiniMax、OpenAI、Anthropic Claude、Google Gemini、OpenRouter、硅基流动等</li>
+        <li>无限添加<strong>自定义 OpenAI / Anthropic 兼容端点</strong>（含各类自建中转站与本地服务）</li>
+        <li>文本、生图、朗读、视频<strong>分模态独立设默认模型</strong></li>
+        <li>内置 <strong>API 请求记录面板</strong>：逐条看实际 token 用量、前缀缓存命中率、耗时与错误码排查</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📦 6. 统一书架、社区广场与整库备份</h3>
+      <ul>
+        <li><strong>世界书架</strong>统一管理小说、角色卡、伴侣与世界书，支持筛选、置顶与批量整理</li>
+        <li><strong>AI 媒体相册</strong>集中收纳所有生成的插画、场景图与伴侣照片</li>
+        <li><strong>社区广场</strong>一键导入精选角色卡、预设、小说与皮肤，支持分享码传递</li>
+        <li><strong>随时带走数据</strong>：标准 PNG/JSON 卡随时导出，Pro 支持整库一键本地 ZIP 备份，恢复永久免费</li>
+      </ul>
     </td>
   </tr>
 </table>
 
 ---
 
-## 为什么做 Foreverse（新梦）？
+## SillyTavern 酒馆格式兼容表
 
-手机上想玩 AI 小说续写或者 SillyTavern（酒馆），过去基本只有两条拧巴的路：要么折腾 Termux / Node.js / 云服务器（锁屏容易掉线、iPhone 原生跑不了），要么进封闭的托管聊天 App（角色带不走、按月扣订阅、模型加价高）。
+完整逐字段核对与迁移清单见 **[docs/SILLYTAVERN-COMPATIBILITY.md](docs/SILLYTAVERN-COMPATIBILITY.md)**：
 
-**Foreverse 把「AI 分支小说阅读器」和「原生手机酒馆 + 长期 AI 伴侣」放进同一个本地优先的原生 App 里：**
-
-1. **导入你自己的书，让故事无限分叉**：TXT / EPUB 一键导书，读到任意一段都能续写、扩写、改写、出剧情选项、切视觉小说（VN）演出、自动画漫画连载、逐段配图/配视频、TTS 听书，还能随时把书里的人物叫出来防剧透聊天。
-2. **手机直接开酒馆，免 Termux 免部署**：原生导入 `chara_card` v1–v3 角色卡（PNG / JSON / `.charx`）、世界书、预设、正则、快速回复、美化皮肤和群聊；支持自带 60+ 家 API Key（DeepSeek / Kimi / 智谱 GLM / 通义千问 / OpenRouter / Claude / Gemini / OpenAI / 中转站等），Key 加密存在本机，请求直连供应商零加价。
+| 能力 / 格式 | 兼容状态 | 说明 |
+| :--- | :---: | :--- |
+| `chara_card` v1 / v2 / v3（PNG / JSON） | ✅ **支持** | 同时含 `ccv3` 与 `chara` 块时优先读取 `ccv3` |
+| `.charx` ZIP 角色卡压缩包 | ✅ **支持** | 直接导入 `card.json` 及内嵌差分立绘/资源 |
+| 社区链接直接导入（Chub / JanitorAI 等） | ✅ **支持** | 手机端直接粘贴公开角色页链接抓取 |
+| 随卡与独立世界书 / Lorebook JSON | ✅ **支持** | V3 装饰器、蓝灯/绿灯条目、次级词、递归与预算控制 |
+| 正则脚本管线与提示词预设 | ✅ **支持** | 原样导入并附带分供应商参数兼容开关 |
+| Quick Reply v2、STscript 子集与群聊 JSON | ✅ **支持** | 常用快捷回复、脚本子集与多角色发言顺序 |
+| 角色卡美化 / HTML 状态栏 / 主题皮肤 | ✅ **支持** | 独立沙箱视图渲染，内置皮肤与主题导入 |
+| 长期记忆与自动上下文压缩 | ✅ **支持** | 插件中心一键开启，避免长聊失忆与 400 超窗 |
+| 按模型原生精确分词器 | 🟡 **部分** | 使用校准后的模型族估算器（精确用量以供应商回执为准） |
+| 向量化世界书检索 | ⬜ **暂未** | 当前使用关键词、次级词、递归与装饰器触发引擎 |
+| 桌面端任意第三方酒馆 JS 浏览器插件 | ⬜ **暂未** | 原生移动客户端架构；强依赖桌面 JS 插件请继续用电脑端或 Termux |
 
 ---
 
-## 全功能清单（9 大模块 · 268 项文档化功能）
+## 80+ 款免费浏览器本地工具（`foreverse.cn/zh/labs`）
 
-完整逐项功能拆解见 **[docs/FEATURES.md](docs/FEATURES.md)**，也可直接在线搜索 **[268 项功能索引](https://foreverse.cn/zh/docs/feature-index)**。
+所有工具**免费、免登录、100% 在你浏览器本地运行**（文件绝不上传服务器）：
 
-### 1. AI 小说阅读与多分支续写
-- **导书与专业阅读器**：支持本地 **TXT / EPUB** 单本或批量导入（自动识别 UTF-8 / GBK / UTF-16 编码与中英文章节）、坚果云 / WebDAV 网盘导书、局域网 **Wi-Fi 传书**；支持 5 种翻页方式、字号行距与字体自定义、夜间/护眼主题、划线笔记、全文搜索。
-- **无损多分支 AI 续写**：选中任意段落即可 **续写、改写、扩写、生成剧情选项卡**；每选一个走向就长出一条独立分支，原书正文永远完整保留，随时切换分支、对照原文或撤销回滚。
-- **书内任意位置 AI 改写**：支持在书内任意章节位置发起改写任务，全程留痕、一键撤销。
-- **VN 剧场模式（视觉小说演出）**：把正在读的小说一键切换为带立绘、对话窗、打字机节奏和选项分支的视觉小说演出，进出共享同一阅读进度。
-- **漫画连载与逐段配图/配视频**：读完一章自动把章节画成连载条漫；也支持选中任意段落实时生成插画或短视频。
-- **TTS 听书与角色配音**：整本按章朗读，支持多档语速与角色音色区分。
-- **防剧透书内角色聊**：读到第 3 章喜欢上某个角色，一键建档开聊——TA 只知道你已经读过的情节，绝不提前剧透。
+| 分类 | 精选免费工具直达 |
+| :--- | :--- |
+| **🎭 角色卡工具** | [角色卡工作台（CCv3 编辑）](https://foreverse.cn/zh/labs/card-studio) · [角色卡体检器](https://foreverse.cn/zh/labs/card-checkup) · [双语角色卡翻译](https://foreverse.cn/zh/labs/card-translator) · [格式转换器（v1–v3）](https://foreverse.cn/zh/labs/card-convert) · [JanitorAI 卡转换](https://foreverse.cn/zh/labs/janitor-card-convert) · [角色卡对比](https://foreverse.cn/zh/labs/card-diff) · [角色卡瘦身](https://foreverse.cn/zh/labs/card-slimmer) · [发布 20 项质检](https://foreverse.cn/zh/labs/card-release-checklist) · [PNG 嵌图提取](https://foreverse.cn/zh/labs/png-card-tool) |
+| **📖 世界书与脚本** | [世界书编辑器](https://foreverse.cn/zh/labs/lorebook-editor) · [世界书触发模拟](https://foreverse.cn/zh/labs/lore-trigger) · [世界书体检](https://foreverse.cn/zh/labs/lorebook-doctor) · [世界书合并](https://foreverse.cn/zh/labs/lorebook-merger) · [小说转世界书](https://foreverse.cn/zh/labs/novel-to-lorebook) · [预设查看器](https://foreverse.cn/zh/labs/preset-viewer) · [酒馆配置对比](https://foreverse.cn/zh/labs/tavern-config-diff) · [正则测试器](https://foreverse.cn/zh/labs/regex-tester) · [宏演练场](https://foreverse.cn/zh/labs/macro-playground) · [MVU 变量校验](https://foreverse.cn/zh/labs/mvu-validator) |
+| **🎨 皮肤与视觉** | [状态栏 / 小手机生成器](https://foreverse.cn/zh/labs/status-bar-maker) · [酒馆主题设计器](https://foreverse.cn/zh/labs/tavern-theme-designer) · [角色卡皮肤](https://foreverse.cn/zh/labs/card-skins) · [开场白预览](https://foreverse.cn/zh/labs/greeting-preview) · [聊天长图生成](https://foreverse.cn/zh/labs/chat-shot) · [聊天导出](https://foreverse.cn/zh/labs/chat-export) · [Live2D / VRM 预览](https://foreverse.cn/zh/labs/live2d-vrm-preview) · [差分表情包](https://foreverse.cn/zh/labs/expression-pack) |
+| **📚 小说、EPUB 与质检** | [TXT 章节/编码体检](https://foreverse.cn/zh/labs/book-checkup) · [TXT 转 EPUB](https://foreverse.cn/zh/labs/epub-maker) · [EPUB 换封面](https://foreverse.cn/zh/labs/epub-cover-changer) · [EPUB 瘦身](https://foreverse.cn/zh/labs/epub-slimmer) · [听书时长估算](https://foreverse.cn/zh/labs/epub-to-audiobook) · [AI 味检测器](https://foreverse.cn/zh/labs/ai-flavor) · [复读体检](https://foreverse.cn/zh/labs/repetition-doctor) · [分支剧情图](https://foreverse.cn/zh/labs/branching-story-map) |
+| **🔑 BYOK 与测速算账** | [API Key 与中转站测速](https://foreverse.cn/zh/labs/api-key-tester) · [模型费用计算器](https://foreverse.cn/zh/labs/cost-calc) · [提示词缓存计算器](https://foreverse.cn/zh/labs/cache-calc) · [模型牌价对比](https://foreverse.cn/zh/labs/price-table) · [上下文透视](https://foreverse.cn/zh/labs/context-lens) · [Token 计数器](https://foreverse.cn/zh/labs/token-counter) |
 
-### 2. 原生手机酒馆（SillyTavern 兼容角色扮演）
-- **免 Termux / 免 Node.js / 免电脑**：安卓与 iPhone 装上即用，直接读取本地文件。
-- **全格式角色卡导入与制作**：支持 **PNG（`tEXt`/`iTXt`/`zTXt`，按酒馆顺序优先读 `ccv3`）、JSON、`.charx` 压缩包**（v1 / v2 / v3），支持直接粘贴 **Chub / JanitorAI 等社区链接导卡**；内置完整卡编辑器、AI 辅助建卡，以及从小说人物一键转角色卡。
-- **世界书（Lorebook）深度兼容**：支持随卡世界书与独立世界书 JSON，兼容 **V3 装饰器（decorators）**、绿灯（关键词触发）/ 蓝灯（常驻）、次要关键词、递归触发、扫描深度与 token 预算控制。
-- **预设、正则、快速回复与美化皮肤**：导入酒馆 Prompt 预设、正则脚本管线、Quick Reply v2、STscript 子集、用户人设（Persona）、单角色世界覆盖设置，以及整套文化母题角色卡美化皮肤。
-- **多角色群聊**：多张角色卡同场互动，支持多种激活策略与导演控制。
-- **多种聊法随心切**：
-  - **沉浸扮演模式** 与 **线上聊模式**（像微信/IM 那样自然分条发气泡）
-  - **聊天剧场模式**：把角色聊天一键切全屏立绘、一句一句推进的 galgame 演出
-  - **整段直出开关**：支持关闭流式逐字输出，整段一次显示
-- **实用聊天增强**：多版本重生成（swipe）、历史任意楼层回溯/分叉、传图对话（视觉理解）、语音输入、按消息 TTS 朗读、消息翻译，以及 **「画下这一刻」（时刻卡）**——选中最近几条高光对话直接画成插图收藏。
+查看全部工具：**[foreverse.cn/zh/labs](https://foreverse.cn/zh/labs)** · 公开评测：**[小说续写榜 Fiction Bench](https://foreverse.cn/zh/research/fiction-bench)** · **[前缀缓存省费实测](https://foreverse.cn/zh/research/cache-economics)** · **[中转站排查指南](https://foreverse.cn/zh/ai-api-relay-guide)**。
 
-### 3. 酒馆插件中心（10 个可独立开关的增强插件）
-- **长记忆与上下文自动压缩**：聊太长不再忘设定、也不易触发上下文超限 `400` 报错；
-- 另含 **剧情选项、状态追踪、回复灵感** 等常用扮演增强插件，按需一键开关。
+---
 
-### 4. 长期记忆 AI 伴侣
-- **专属伴侣模式**：从零养成或把任意角色卡一键设为伴侣，拥有长期记忆、性格与扮演风格预设、独立资料档案、好感度/状态报告，以及自定义头像、聊天气泡与皮肤装扮。
-- **主动消息与实时语音通话**：离开 App 后 TA 也会结合时间与记忆主动发消息找你，还能直接打语音电话。
-- **照片动态、自拍与跳舞视频**：支持要自拍、拍合照、看 TA 的照片动态，以及生成角色跳舞短视频。
-- **偷看 TA 的手机**：进入伴侣的虚拟手机，翻看 TA 的日记、日程表与相册。
-- **TA 的世界与朋友们**：伴侣拥有后台持续自转的个人世界与树洞/论坛动态，你还可以自定义添加 NPC 朋友进群插话。
-- **互动道具与礼物商城**：支持发红包、转账、发位置、送礼物，以及在礼物商城里互送互动道具。
+## 价格与下载
 
-### 5. App 内智能体（Agent）、自定义助手与 MCP
-- **悬浮球与 Agent 工作台**：首页、阅读页、酒馆页随时唤起，让 AI 助手帮你读写小说、建角色卡、改世界书/预设/正则、批量配图画漫画、从网盘导书。
-- **三档审批模式 + 版本历史一键回滚**：支持「只读 / 每次确认 / 自动执行」三档审批，写文件或花钱前透明展示动作，不满意随时在版本历史里一键回滚。
-- **后台与云端离场长任务**：确认后可切出 App 继续跑，配账户级月度额度上限控制。
-- **自定义助手、技能与 MCP**：支持创建自定义助手、管理技能授权、接入外部 **MCP 服务器** 与插件市场工具。
+**无月费订阅**，自带 Key 零加价，不想配 Key 也可直接用官方按量积分（[价格详情](https://foreverse.cn/zh/pricing)）：
 
-### 6. 自带 API Key（BYOK · 60+ 供应商）与无订阅定价
-- **内置 60+ 模型供应商预设**：DeepSeek、Kimi、智谱 GLM、通义千问 Qwen、MiniMax、OpenRouter、OpenAI、Anthropic Claude、Google Gemini、xAI Grok、硅基流动等，同时支持任意自定义 OpenAI / Anthropic 兼容中转站与本地部署接口。
-- **Key 本地加密、请求直连零加价**：你的 Key 只存在自己手机里，对话和续写直连供应商；支持文本/图片/语音/视频按模态分别设默认模型、前缀缓存优化、向量记忆，并提供完整的 **API 请求记录与报错排查日志**。
-- **无按月自动续费订阅**（完整说明见 [foreverse.cn/zh/pricing](https://foreverse.cn/zh/pricing)）：
-
-| 方案 | 费用 | 包含内容 |
+| 方案 | 价格 | 包含内容 |
 | :--- | :--- | :--- |
-| **免费版（BYOK 自带 Key）** | **¥0 / 月** | 完整支持 60+ 供应商自带 Key（零加价），免费库上限 **3 本书 + 3 张角色卡 + 3 个伴侣**，支持免费恢复备份 |
-| **官方积分包（可选）** | **¥19 / $2.99 起（永不过期）** | 不想自己折腾 Key 时直接用官方多模型渠道；**首次登录送 5,000 积分** |
-| **Pro 终身版（一次性买断）** | **¥144 / $19.99 一次** | 解除本地书架/角色卡/伴侣数量上限 + 解锁一键 **整库 ZIP 本地备份**（换机搬家无忧） |
+| **免费版（BYOK）** | **¥0 / 月** | 62+ 家供应商自带 Key 直连零加价；本地免费存 **3 本书、3 张角色卡、3 个伴侣**；备份恢复免费 |
+| **官方积分（可选）** | **按需充值（永不过期）** | 免配 Key 直接调用官方模型；首次登录即送 **5,000 体验积分** |
+| **Pro 终身买断** | **一次性买断（无月费）** | 解除本地书架/卡位上限 + 解锁全库一键 **本地 ZIP 完整备份** |
 
-### 7. 书架管理、画廊、搬家与社区广场
-- **统一「世界」书架 & AI 画廊**：小说、角色卡、伴侣、世界书、互动作品统一管理；所有生成插图、伴侣照片、时刻卡自动归档到统一画廊。
-- **整库备份与跨设备搬家**：随时导出标准 PNG/JSON 角色卡和世界书，Pro 支持一键整库 ZIP 备份，任何设备免费一键恢复。
-- **社区广场与口令分享**：逛社区角色卡、预设、小说和主题皮肤一键导入，也支持发卡分享与创作分成。
+### 官方下载渠道
 
----
-
-## 70+ 免费浏览器小工具（`foreverse.cn/zh/labs` · 本地零上传）
-
-以下全部工具 **免登录、免费、在浏览器本地运行，不上传你的卡或小说文件**：
-
-- **角色卡工具链**：[角色卡工作台 (CCv3 编辑器)](https://foreverse.cn/zh/labs/card-studio) · [角色卡体检器](https://foreverse.cn/zh/labs/card-checkup) · [双语角色卡翻译器](https://foreverse.cn/zh/labs/card-translator) · [v1/v2/v3 格式转换](https://foreverse.cn/zh/labs/card-convert) · [JanitorAI 卡转换](https://foreverse.cn/zh/labs/janitor-card-convert) · [角色卡对比器](https://foreverse.cn/zh/labs/card-diff) · [角色卡瘦身](https://foreverse.cn/zh/labs/card-slimmer) · [发布前 20 项质检清单](https://foreverse.cn/zh/labs/card-release-checklist)
-- **世界书、预设、正则与前端卡**：[独立世界书编辑器](https://foreverse.cn/zh/labs/lorebook-editor) · [世界书绿灯/蓝灯触发测试](https://foreverse.cn/zh/labs/lore-trigger) · [世界书体检医生](https://foreverse.cn/zh/labs/lorebook-doctor) · [小说按章拆书转世界书](https://foreverse.cn/zh/labs/novel-to-lorebook) · [预设查看器](https://foreverse.cn/zh/labs/preset-viewer) · [酒馆配置对比合并](https://foreverse.cn/zh/labs/tavern-config-diff) · [正则调试器](https://foreverse.cn/zh/labs/regex-tester) · [MVU / Zod / EJS 变量卡校验器](https://foreverse.cn/zh/labs/mvu-validator) · [状态栏 / 小手机可视化生成器](https://foreverse.cn/zh/labs/status-bar-maker) · [酒馆主题配色设计器](https://foreverse.cn/zh/labs/tavern-theme-designer)
-- **小说、EPUB 与去 AI 味**：[TXT 书籍体检器](https://foreverse.cn/zh/labs/book-checkup) · [TXT 转 EPUB](https://foreverse.cn/zh/labs/epub-maker) · [EPUB 换封面](https://foreverse.cn/zh/labs/epub-cover-changer) · [中文 AI 味检测器](https://foreverse.cn/zh/labs/ai-flavor) · [复读检测医生](https://foreverse.cn/zh/labs/repetition-doctor) · [抢话/代写检测器](https://foreverse.cn/zh/labs/impersonation-checker) · [剧情分支地图](https://foreverse.cn/zh/labs/branching-story-map)
-- **BYOK 算账与接口排查**：[BYOK 账单计算器](https://foreverse.cn/zh/labs/cost-calc) · [缓存省钱计算器](https://foreverse.cn/zh/labs/cache-calc) · [API Key 连通性测试](https://foreverse.cn/zh/labs/api-key-tester) · [大模型实时价格表](https://foreverse.cn/zh/labs/price-table) · [Token 计数器](https://foreverse.cn/zh/labs/token-counter)
+- **安卓官网直装 APK（中国大陆推荐）**：[foreverse.cn/download](https://foreverse.cn/download)（海外镜像：[foreverse.app/download-app](https://foreverse.app/download-app)）
+  - 当前版本：**`v1.1.5`**（`132 MB`）· SHA-256：`f9e001e73b1e933cc7adcfb4348b5774328833c6e6fb03f11afc305f3be8b7ad`
+- **Android（Google Play）**：[play.google.com/store/apps/details?id=app.foreverse.android](https://play.google.com/store/apps/details?id=app.foreverse.android)
+- **iPhone & iPad（App Store）**：[apps.apple.com/app/id6791037004](https://apps.apple.com/app/id6791037004) *（中国大陆以外部分地区可用，中国大陆 App Store 暂未上架）*
+- *提示：Google Play 版与官网直装 APK 数据目录互相独立，切换渠道前请先导出备份。*
 
 ---
 
-## 下载与校验
+## 开源生态项目
 
-- **大陆安卓官网直装 APK**：[foreverse.cn/download](https://foreverse.cn/download)（当前版本 **`v1.1.5`**，132 MB）
-  - 官方包 SHA-256 校验码：`f9e001e73b1e933cc7adcfb4348b5774328833c6e6fb03f11afc305f3be8b7ad`
-- **Google Play（安卓国际版）**：[Google Play 商店页](https://play.google.com/store/apps/details?id=app.foreverse.android)
-- **App Store（iPhone / iPad，海外部分地区）**：[App Store 商店页](https://apps.apple.com/app/id6791037004)
-- *提示：官网 APK 版与 Google Play 版数据目录互相隔离，不能直接覆盖安装；切换渠道前请先导出备份。*
+新梦客户端本身闭源，但我们把角色卡创作技能、角色卡/世界书命令行诊断库、小说续写评测集、去 AI 味规则与移动酒馆索引全部开源给社区：
 
----
-
-## 坦诚说明：哪些人可能不适合 Foreverse？
-
-- **想要 PC / Mac 桌面端**：目前只做了 Android 和 iOS 原生端，还没有电脑桌面端。
-- **强依赖 SillyTavern 第三方桌面 JS 扩展插件**：手机原生端无法直接运行酒馆网页版里的任意自定义 JS 扩展，重度扩展玩家建议继续用电脑酒馆或 Termux/Wivern 完整壳。
-- **要求客户端本身必须开源**：本 App 客户端闭源（只开源了技能包、角色卡诊断工具库、提示词、规则与评测数据）；若只要纯开源客户端可参考 ChatterUI、LettuceAI 或原版 SillyTavern。
-
----
-
-## 高频问题（FAQ）
-
-### 手机上不想装 Termux，安卓和 iPhone 能直接玩酒馆角色卡吗？
-可以。Foreverse 是原生安卓和 iOS 客户端，直接导入 PNG / JSON / `.charx` 格式的 `chara_card` v1–v3 角色卡、世界书、预设、正则与群聊，不需要折腾 Termux、Node.js 或自建服务器。详见 [手机酒馆说明页](https://foreverse.cn/zh/sillytavern-android) 与 [酒馆整站搬家指南](https://foreverse.cn/zh/docs/guide-roleplay/migrate-from-sillytavern)。
-
-### 用自己的 DeepSeek / OpenRouter 等 API Key 会收中转费吗？
-不会。BYOK 模式下你的 API Key 加密存在手机本地，请求直连你配置的服务商，Foreverse 不加价、不收月费。
-
-### 续写本地小说会把原来的 TXT / EPUB 改乱吗？
-不会。所有 AI 续写和剧情分支都单独保存在追加式分支记录里，原书正文一字不动，随时可以切回原文、切到别的分支或一键撤销。
-
----
-
-## 我们的开源生态仓库
-
-| 仓库 | 说明 | 协议 |
+| 开源仓库 | 简介 | 协议 |
 | :--- | :--- | :---: |
-| [`foreverse-app/character-card-skills`](https://github.com/foreverse-app/character-card-skills) | 角色卡创作 Agent 技能包 + 15 张原创角色卡 + 校准过的 AI 味检测器（适配 Claude Code / Cursor / Codex / Gemini CLI） | MIT |
-| [`foreverse-app/character-card-tools`](https://github.com/foreverse-app/character-card-tools) | 零依赖 TypeScript / Node CLI 角色卡工具库：CCv1–v3 体检、版本转换、字段/世界书 Diff、世界书触发与正则模拟 | MIT |
-| [`foreverse-app/awesome-sillytavern-mobile`](https://github.com/foreverse-app/awesome-sillytavern-mobile) | 手机玩酒馆（SillyTavern）全路线中立索引：Termux、安卓打包壳、远程部署与各原生兼容 App | CC0-1.0 |
-| [`foreverseapp/awesome-ai-fiction`](https://github.com/foreverseapp/awesome-ai-fiction) | 中英双语 AI 小说续写、角色扮演、伴侣、TTS 与本地优先工具精选清单 | CC0-1.0 |
-| [`foreverseapp/webnovel-continuation-bench`](https://github.com/foreverseapp/webnovel-continuation-bench) | 多模型长篇小说续写评测方法论、三大失效模式与公开数据集 | MIT |
-| [`foreverseapp/fiction-continuation-prompts`](https://github.com/foreverseapp/fiction-continuation-prompts) | 162 套实测小说续写、剧情选项与画面提示词模板 | MIT |
-| [`foreverseapp/zh-ai-flavor-rules`](https://github.com/foreverseapp/zh-ai-flavor-rules) | 中文 AI 味检测规则集与零依赖参考实现 | MIT |
+| **[`foreverse-app/character-card-skills`](https://github.com/foreverse-app/character-card-skills)** | 适配 Claude Code / Cursor / Codex / Gemini CLI 的角色卡创作技能包、原创 CCv3 角色卡与校准版 AI 味检测器 | MIT |
+| **[`foreverse-app/character-card-tools`](https://github.com/foreverse-app/character-card-tools)** | 零依赖 TypeScript 库与 CLI：CCv1–v3 体检、版本转换、差异对比与世界书/正则触发模拟 | MIT |
+| **[`foreverse-app/awesome-sillytavern-mobile`](https://github.com/foreverse-app/awesome-sillytavern-mobile)** | 手机端运行或兼容 SillyTavern 酒馆全路线中立导航（Termux / APK / 远程部署 / 原生兼容客户端） | CC0-1.0 |
+| **[`foreverseapp/awesome-ai-fiction`](https://github.com/foreverseapp/awesome-ai-fiction)** | 中英双语 AI 小说续写、角色扮演、伴侣、听书与本地优先工具精选列表 | CC0-1.0 |
+| **[`foreverseapp/webnovel-continuation-bench`](https://github.com/foreverseapp/webnovel-continuation-bench)** | 多模型长篇小说续写盲测方法、三大失效模式与公开评测集 | MIT |
+| **[`foreverseapp/fiction-continuation-prompts`](https://github.com/foreverseapp/fiction-continuation-prompts)** | 162 套实测小说续写、剧情分支与场景插画提示词模板 | MIT |
+| **[`foreverseapp/zh-ai-flavor-rules`](https://github.com/foreverseapp/zh-ai-flavor-rules)** | 中文去 AI 味文风规则集与零依赖检测实现 | MIT |
+
+> [!NOTE]
+> **关于本仓库**：本仓库是 **Foreverse（新梦）** 的官方产品主页、版本日志、酒馆格式兼容矩阵与公开问题反馈入口。新梦是兼容 SillyTavern 标准文件格式的独立原生应用，与 SillyTavern 官方项目无隶属关系。
 
 ---
 
-## 反馈与联系
+<div align="center">
 
-- **提 Bug / 角色卡或世界书兼容问题**：[新建 Issue](https://github.com/foreverse-app/foreverse/issues/new/choose)
-- **功能许愿与玩家讨论**：[GitHub Discussions](https://github.com/foreverse-app/foreverse/discussions)
-- **官网与教程**：[foreverse.cn](https://foreverse.cn) · [foreverse.app](https://foreverse.app)
-- **官方 X**：[@foreversesup](https://x.com/foreversesup) · **支持邮箱**：`support@foreverse.app`
+### 反馈问题与联系我们
+
+[提交 Bug / 角色卡兼容问题](https://github.com/foreverse-app/foreverse/issues/new/choose) ·
+[功能建议与讨论](https://github.com/foreverse-app/foreverse/discussions) ·
+[中文官网](https://foreverse.cn) ·
+[使用教程](https://foreverse.cn/zh/docs) ·
+[X (@foreversesup)](https://x.com/foreversesup) ·
+`support@foreverse.app`
+
+<sub>如果新梦或这 80+ 款免费网页工具帮到了你，欢迎顺手点个 ⭐ Star 支持一下！</sub>
+
+</div>
