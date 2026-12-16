@@ -224,7 +224,7 @@ We publish the data behind our own model recommendations and prompt architecture
 ## Honest Limits (Who Should Pick Something Else)
 
 - **Need a PC / macOS / Linux desktop client?** Foreverse is currently **Android and iOS only**. For desktop, use official [SillyTavern](https://github.com/SillyTavern/SillyTavern), [RisuAI](https://github.com/kwaroran/RisuAI), or a desktop client.
-- **Require an open-source mobile app?** Foreverse's main client is closed-source. If open source is a hard requirement, check [ChatterUI](https://github.com/Vali-98/ChatterUI), [LettuceAI](https://github.com/LettuceAI/app), or [Termux + SillyTavern](https://docs.sillytavern.app/installation/android-termux/).
+- **Require an open-source mobile app?** Foreverse's main client is closed-source. If open source is a hard requirement, check [ChatterUI](https://github.com/Vali-98/ChatterUI), [LettuceAI](https://github.com/LettuceAI/app), or [Termux + SillyTavern](https://docs.sillytavern.app/installation/android-%28termux%29/).
 - **Rely on custom third-party SillyTavern JS extensions?** Native mobile clients cannot run arbitrary browser JS extensions from desktop ST — stick with desktop ST or a Termux/Android full-ST wrapper.
 - **Want an unlimited free hosted chat feed without API keys?** Foreverse is designed for readers and roleplayers who bring their own keys (zero markup) or prefer pay-as-you-go official credits with no ads and no monthly lock-in.
 
