@@ -121,9 +121,8 @@
   </tr>
 </table>
 
-<details>
-<summary><strong>展开查看更多实机画面</strong>（角色扮演对话栏、分支剧情选项卡、书内逐段 AI 插画）</summary>
-<br />
+### 更多实机画面（角色扮演对话栏、分支剧情选项卡、书内逐段 AI 插画）
+
 <table>
   <tr>
     <td align="center" width="33%">
@@ -140,7 +139,6 @@
     </td>
   </tr>
 </table>
-</details>
 
 ---
 
@@ -163,7 +161,7 @@
 
 ## 本地优先架构
 
-你的小说、角色卡、世界书、可编辑记忆文件和 AES 加密后的 API 密钥都保存在手机本地；BYOK 模式下请求**直接从手机发往你选的模型供应商**，不经新梦服务器中转、不收任何加价。
+你的小说、角色卡、世界书、可编辑记忆文件和系统级加密后的 API 密钥都保存在手机本地；常规本地 BYOK 模式下，请求**直接从手机发往你选的模型供应商**、不收加价（若主动开启联网搜索、记忆检索或使用自带 Key 运行云端功能，处理规则详见 [隐私政策](https://foreverse.cn/zh/privacy)）。
 
 ```mermaid
 flowchart LR
@@ -172,7 +170,7 @@ flowchart LR
     Cards["🎭 酒馆角色卡（v1–v3 / .charx）\n世界书 · 正则 · 预设"]
     Comp["💬 AI 伴侣\n可编辑本地记忆 · 语音通话"]
     Agent["🤖 内置 Agent 工作台\n沙箱工具调用 · 版本回滚"]
-    Keys["🔐 系统级加密 API 密钥\n（绝不上传服务器）"]
+    Keys["🔐 系统级加密 API 密钥\n（常规本地 BYOK 存于本机）"]
   end
 
   subgraph Providers["⚡ 自由选模型"]

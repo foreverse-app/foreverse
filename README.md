@@ -14,12 +14,21 @@
 <p>
   <strong>Native AI Novel Reader · SillyTavern-Compatible Mobile Client · Long-Term AI Companion</strong>
   <br />
-  <sub>Android &amp; iOS · Local-First · 62+ BYOK Providers (Zero Markup) · No Monthly Subscription</sub>
+  <strong>多分支 AI 续写小说阅读器 · 免 Termux 手机酒馆（SillyTavern 兼容）· 长期记忆 AI 伴侣</strong>
+  <br />
+  <sub>Android &amp; iOS · Local-First 本地优先 · 62+ BYOK Providers 零加价直连 · No Monthly Subscription 无月费订阅</sub>
+</p>
+
+<p>
+  <strong>🌐 Language / 语言：</strong>
+  <a href="#visual-tour"><strong>English（当前页）</strong></a> ·
+  <a href="#chinese-overview"><strong>简体中文完整介绍（本页直达 ↓）</strong></a> ·
+  <a href="README_CN.md"><strong>独立纯中文页 README_CN.md</strong></a>
 </p>
 
 <p>
   <a href="README.md"><img src="https://img.shields.io/badge/Lang-English-111827?style=flat-square" alt="English" /></a>
-  <a href="README_CN.md"><img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-B91C1C?style=flat-square" alt="简体中文" /></a>
+  <a href="#chinese-overview"><img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%88%E6%9C%AC%E9%A1%B5%E7%9B%B4%E8%BE%BE%EF%BC%89-B91C1C?style=flat-square" alt="简体中文（本页直达）" /></a>
   <a href="docs/FEATURES.md"><img src="https://img.shields.io/badge/Features-9%20Modules%20%C2%B7%20268%20Items-4F46E5?style=flat-square" alt="Full Feature Catalog" /></a>
   <a href="docs/SILLYTAVERN-COMPATIBILITY.md"><img src="https://img.shields.io/badge/SillyTavern-Compatibility%20Matrix-0F766E?style=flat-square" alt="SillyTavern Compatibility" /></a>
 </p>
@@ -122,9 +131,8 @@
   </tr>
 </table>
 
-<details>
-<summary><strong>View more real in-app captures</strong> (Roleplay composer, branching choice cards, inline AI scene illustration)</summary>
-<br />
+### More In-App Captures (Roleplay Composer, Branching Choice Cards & Inline Scene Illustration)
+
 <table>
   <tr>
     <td align="center" width="33%">
@@ -141,7 +149,6 @@
     </td>
   </tr>
 </table>
-</details>
 
 ---
 
@@ -164,7 +171,7 @@ Most mobile AI apps make you pick one painful trade-off: fight Termux/Node.js ba
 
 ## Local-First Architecture
 
-Your books, character cards, lorebooks, editable memory files, and AES-encrypted API keys stay on your device. In BYOK mode, prompts travel **directly from your phone to your chosen provider** — never proxied or marked up by Foreverse servers.
+Your books, character cards, lorebooks, editable memory files, and AES-encrypted API keys stay on your device. In standard local BYOK mode, prompts travel **directly from your phone to your chosen provider** with zero markup. (Optional cloud features such as web search, cloud memory indexing, or cloud companion tasks follow our [Privacy Policy](https://foreverse.app/privacy#cloud).)
 
 ```mermaid
 flowchart LR
@@ -173,7 +180,7 @@ flowchart LR
     Cards["🎭 SillyTavern Cards (v1–v3 / .charx)\nWorldbooks · Regex · Presets"]
     Comp["💬 AI Companions\nEditable Memory · Voice Calls"]
     Agent["🤖 In-App Agent Workspace\nSandboxed Tools · Version Rollback"]
-    Keys["🔐 AES-Encrypted API Keys\n(Never leave device)"]
+    Keys["🔐 AES-Encrypted API Keys\n(Stored locally in standard BYOK)"]
   end
 
   subgraph Providers["⚡ Your Choice of Models"]
@@ -326,32 +333,16 @@ No monthly subscriptions. Start free with your own key or official starter credi
 
 ## FAQ & Honest Scope
 
-<details>
-<summary><strong>Who should pick something else?</strong></summary>
-<br />
-
-- **Need a Windows / macOS / Linux desktop app?** Foreverse is currently **Android and iOS only**. On desktop, use [SillyTavern](https://github.com/SillyTavern/SillyTavern) or [RisuAI](https://github.com/kwaroran/RisuAI).
-- **Require an open-source mobile binary?** Foreverse's mobile app is closed-source (our card skills, CLI tools, benchmarks, prompts, and lint rules are open-source below). For open-source mobile clients, see [ChatterUI](https://github.com/Vali-98/ChatterUI) or [LettuceAI](https://github.com/LettuceAI/app).
-- **Depend on custom desktop SillyTavern JS browser extensions?** Use desktop ST or Termux + ST.
-</details>
-
-<details>
-<summary><strong>Can I run SillyTavern cards on Android or iPhone without Termux or a PC?</strong></summary>
-<br />
-Yes. Import standard PNG, JSON, or <code>.charx</code> cards plus worldbooks, regex pipelines, presets, Quick Replies, and group chats directly on your phone — no Node.js, Termux, or remote server needed. Guides: <a href="https://foreverse.app/sillytavern-android">Android</a> · <a href="https://foreverse.app/sillytavern-iphone">iPhone</a>.
-</details>
-
-<details>
-<summary><strong>How does BYOK work, and where are my API keys stored?</strong></summary>
-<br />
-Paste your own key from any of 62+ providers (or any custom OpenAI/Anthropic-compatible base URL). Keys stay AES-encrypted on your device and requests go directly to your provider at raw list rates with zero markup.
-</details>
-
-<details>
-<summary><strong>Does AI novel continuation overwrite my EPUB or TXT book?</strong></summary>
-<br />
-Never. Every continuation, rewrite, or plot-choice fork saves onto its own parallel branch while the original novel text stays completely untouched.
-</details>
+- **Who should pick something else?**
+  - **Need a Windows / macOS / Linux desktop app?** Foreverse is currently **Android and iOS only**. On desktop, use [SillyTavern](https://github.com/SillyTavern/SillyTavern) or [RisuAI](https://github.com/kwaroran/RisuAI).
+  - **Require an open-source mobile binary?** Foreverse's mobile app is closed-source (our card skills, CLI tools, benchmarks, prompts, and lint rules are open-source below). For open-source mobile clients, see [ChatterUI](https://github.com/Vali-98/ChatterUI) or [LettuceAI](https://github.com/LettuceAI/app).
+  - **Depend on custom desktop SillyTavern JS browser extensions?** Use desktop ST or Termux + ST.
+- **Can I run SillyTavern cards on Android or iPhone without Termux or a PC?**
+  Yes. Import standard PNG, JSON, or `.charx` cards plus worldbooks, regex pipelines, presets, Quick Replies, and group chats directly on your phone — no Node.js, Termux, or remote server needed. Guides: [Android](https://foreverse.app/sillytavern-android) · [iPhone](https://foreverse.app/sillytavern-iphone).
+- **How does BYOK work, and where are my API keys stored?**
+  Paste your own key from any of 62+ providers (or any custom OpenAI/Anthropic-compatible base URL). In standard local BYOK mode, keys stay AES-encrypted on your device and requests go directly to your provider at raw list rates with zero markup. If you opt into cloud features using your own key, handling follows our [Privacy Policy](https://foreverse.app/privacy#cloud).
+- **Does AI novel continuation overwrite my EPUB or TXT book?**
+  Never. Every continuation, rewrite, or plot-choice fork saves onto its own parallel branch while the original novel text stays completely untouched.
 
 ---
 
@@ -371,6 +362,55 @@ While the Foreverse mobile app itself is closed-source, we build and maintain op
 
 > [!NOTE]
 > **About this repository:** Official product hub, release changelog, compatibility matrix, and public issue/feature tracker for **Foreverse** (Android & iOS). Foreverse is an independent application compatible with standard SillyTavern file formats and is not affiliated with or endorsed by the SillyTavern project.
+
+---
+
+<a id="chinese-overview"></a>
+
+<div align="center">
+
+<a href="https://foreverse.cn">
+  <img src="assets/hero-banner-zh.jpg" alt="Foreverse · 新梦 — 你的故事，永不落幕。原生 AI 小说续写阅读器、免 Termux 手机酒馆与 AI 伴侣" width="100%" />
+</a>
+
+<h2>简体中文完整产品介绍 · Foreverse（新梦）</h2>
+
+<p>
+  <strong>原生 AI 分支小说阅读器 · 免 Termux 手机酒馆（SillyTavern 兼容）· 长期记忆 AI 伴侣</strong><br />
+  <sub>Android &amp; iOS · 本地优先 · 62+ 家 BYOK 供应商直连零加价 · 无月费订阅 · <a href="README_CN.md">独立纯中文页 README_CN.md</a></sub>
+</p>
+
+<p>
+  <a href="https://foreverse.cn/download"><img src="https://img.shields.io/badge/%E5%AE%89%E5%8D%93%E5%AE%98%E6%96%B9%E7%9B%B4%E8%A3%85-APK%20v1.1.5-2563EB?style=for-the-badge&logo=android&logoColor=white" alt="安卓官方直装 APK" /></a>
+  <a href="https://play.google.com/store/apps/details?id=app.foreverse.android"><img src="https://img.shields.io/badge/Google%20Play-Android-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" /></a>
+  <a href="https://apps.apple.com/app/id6791037004"><img src="https://img.shields.io/badge/App%20Store-iPhone%20%26%20iPad-000000?style=for-the-badge&logo=apple&logoColor=white" alt="App Store（海外区）" /></a>
+</p>
+
+</div>
+
+### 六大核心模块一览（完整 9 大模块 · 268 项清单见 [docs/FEATURES.md](docs/FEATURES.md)）
+
+| 核心模块 | 主要能力 |
+| :--- | :--- |
+| **1. AI 分支小说阅读器** | 批量导入本地 TXT / EPUB（支持 WebDAV/坚果云与 Wi-Fi 传书）；任意段落划词续写、扩写、改写或出剧情选项，全部落在独立分支上、原文一字不改；VN 视觉小说剧场、自动连载漫画、逐段 AI 插画与离线缓存听书（0.5×–2.5×）；防剧透书内角色聊天（记忆严格止步当前进度） |
+| **2. 免 Termux 手机酒馆客户端** | 原生导入标准 `chara_card` v1/v2/v3（PNG / JSON）与 `.charx` 压缩包及 Chub / JanitorAI 公开链接；完整世界书（V3 装饰器、绿灯/蓝灯词条、次级关键词、递归与 Token 预算）、正则管线、预设、Quick Reply v2、群聊与美化皮肤/HTML 状态栏；内置 10 项插件中心（长记忆、上下文自动压缩、状态追踪、回复灵感） |
+| **3. 长期记忆 AI 伴侣** | 任意角色卡可一键升级为长期伴侣，记忆文件保存在手机本机且可逐行编辑；支持主动发消息（默认关闭，可设频率与免打扰）、实时语音通话、自拍/合照相册、偷看伴侣手机（日记/行程/相册）与自主社交圈 |
+| **4. 内置 Agent 工作台与 MCP** | 在书架、阅读器或聊天中随时唤出悬浮球助手，跨章节读剧情、建设定、改世界书、做卡片或配图；三档安全模式（只读 / 确认后执行 / 自动）+ 版本历史一键回退；支持自定义助手、技能挂载与 MCP 工具接入 |
+| **5. 62+ 家 BYOK 供应商与请求监视器** | 出厂预置 DeepSeek、Kimi、智谱 GLM、通义千问、OpenAI、Anthropic Claude、Google Gemini、OpenRouter、硅基流动等 62 家供应商 + 无限自定义 OpenAI/Anthropic 兼容端点；文本/生图/语音/视频分别选默认模型；内置请求记录查精确 Token、前缀缓存命中率与错误诊断 |
+| **6. 80+ 免费浏览器本地工具与零锁定备份** | 官网 [foreverse.cn/zh/labs](https://foreverse.cn/zh/labs) 免费提供 80+ 浏览器本地工具（角色卡 V2/V3 编辑器、世界书编辑器、双语翻译、AI 味体检器、复读诊断、API Key 与中转站测速、EPUB 换封面/压缩/听书算时等）；支持随时导出标准 PNG/JSON 角色卡与整库本地 ZIP 备份 |
+
+### 价格方案与下载（零月费订阅）
+
+| 方案 | 价格 | 包含内容 |
+| :--- | :--- | :--- |
+| **免费版（BYOK）** | **¥0 / 月** | 全量 62+ 供应商自带 Key 直连（零加价），本地免费存 **3 本书、3 张角色卡、3 位伴侣**，支持备份恢复 |
+| **官方体验积分（可选）** | **¥19 起（永不过期）** | 不配 API Key 也能直接开聊或续写；**首次登录送 5,000 体验积分**，按实际使用计费 |
+| **Pro 终身买断** | **国内支付宝 ¥144 / 海外 $19.99（一次买断）** | 解除本地书架/卡位/伴侣数量上限 + 解锁整库一键本地 ZIP 备份 |
+
+- **安卓中国大陆官方直装 APK（`v1.1.5`）**：[foreverse.cn/download](https://foreverse.cn/download) · 中文官网：[foreverse.cn](https://foreverse.cn)
+- **安卓海外 Google Play**：[Google Play 商店](https://play.google.com/store/apps/details?id=app.foreverse.android)
+- **iPhone / iPad App Store**：[App Store](https://apps.apple.com/app/id6791037004)（中国大陆 App Store 暂不可用）
+- **隐私说明**：常规本地 BYOK 模式下，API Key 经系统级加密保存在手机本机，请求直连模型厂商；若主动开启联网搜索、记忆检索或使用自带 Key 运行云端功能，按 [隐私政策](https://foreverse.cn/zh/privacy) 执行。
 
 ---
 
