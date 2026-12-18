@@ -51,6 +51,7 @@
 
 <p>
   <a href="#visual-tour-v11x-live-ui">Visual Tour</a> ·
+  <a href="#video-tutorials">Video Tutorials</a> ·
   <a href="#whats-new-in-11x">What's New in 1.1.x</a> ·
   <a href="#how-foreverse-compares">vs Alternatives</a> ·
   <a href="#local-first--optional-cloud-architecture">Architecture</a> ·
@@ -154,6 +155,23 @@
     </td>
   </tr>
 </table>
+
+---
+
+## Video Tutorials
+
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=fSJHpw-zH1E">
+    <img src="assets/videos/ep1-card-studio.jpg" alt="Watch Ep1 · How to Make a SillyTavern Character Card & Lorebook · 4:42" width="680" />
+  </a>
+</div>
+
+**Ep1 · How to Make a SillyTavern Character Card & Lorebook · 4:42**
+
+Build a lean V3 character card from scratch, move side world info into keyword-triggered green lorebook entries so long chats stay sharp past turn 20, run the 20-point checkup in your browser, and import the exported PNG straight into Foreverse on Android or iPhone without Termux.
+
+- Tools shown: [Card Studio](https://foreverse.app/labs/card-studio) · [Lorebook Editor](https://foreverse.app/labs/lorebook-editor) · [Card Checkup](https://foreverse.app/labs/card-checkup) · [Cost Calculator](https://foreverse.app/labs/cost-calc)
+- Official channel: [YouTube `@foreverse-app1`](https://www.youtube.com/@foreverse-app1)
 
 ---
 
@@ -407,6 +425,8 @@ While the Foreverse mobile app itself is closed-source, we build and maintain op
 </p>
 
 </div>
+
+> **视频教程**：[角色卡与世界书制作实操（英文 · 4 分 42 秒 · YouTube）](https://www.youtube.com/watch?v=fSJHpw-zH1E) · 如不便访问 YouTube，可直接打开[在线角色卡工作台](https://foreverse.cn/zh/labs/card-studio)或阅读[手机酒馆免 Termux 图文指南](https://foreverse.cn/zh/sillytavern-android)。
 
 ### 1.1.x 中文实机界面一览
 

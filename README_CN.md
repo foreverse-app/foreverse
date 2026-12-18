@@ -157,6 +157,14 @@
 
 ---
 
+## 视频教程
+
+> **角色卡与世界书制作实操（英文 · 4 分 42 秒 · YouTube）**：[前往 YouTube 观看](https://www.youtube.com/watch?v=fSJHpw-zH1E) · [官方频道 `@foreverse-app1`](https://www.youtube.com/@foreverse-app1)
+>
+> 如不便访问 YouTube，可直接使用免费纯本地工具[在线角色卡工作台](https://foreverse.cn/zh/labs/card-studio)，或阅读[手机酒馆免 Termux 图文指南](https://foreverse.cn/zh/sillytavern-android)。
+
+---
+
 ## 1.1.x 重磅更新速览
 
 - **RisuRealm / RisuAI 角色卡兼容**：粘贴 RisuRealm 链接直接导入，完整支持 RisuAI 宏、正则、默认变量、背景样式与按名引用的立绘/表情图。
