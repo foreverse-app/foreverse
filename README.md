@@ -160,18 +160,28 @@
 
 ## Video Tutorials
 
-<div align="center">
-  <a href="https://www.youtube.com/watch?v=fSJHpw-zH1E">
-    <img src="assets/videos/ep1-card-studio.jpg" alt="Watch Ep1 · How to Make a SillyTavern Character Card & Lorebook · 4:42" width="680" />
-  </a>
-</div>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=fSJHpw-zH1E">
+        <img src="assets/videos/ep1-card-studio.jpg" alt="Watch Ep1 · How to Make a SillyTavern Character Card & Lorebook · 4:42" width="440" />
+      </a><br />
+      <strong>Ep1 · Character Card &amp; Green Lorebook · 4:42</strong><br />
+      <sub>Build a lean V3 card, wire keyword-triggered green lorebook entries, run the 20-point checkup, and import PNG straight to mobile without Termux.</sub><br />
+      <sub><a href="https://foreverse.app/labs/card-studio">Card Studio</a> · <a href="https://foreverse.app/labs/lorebook-editor">Lorebook Editor</a> · <a href="https://foreverse.app/labs/card-checkup">Card Checkup</a></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=UPooM7H9bX4">
+        <img src="assets/videos/ep2-janitor-proxy.jpg" alt="Watch Ep2 · Janitor AI Proxy Tutorial: Fix Proxy Errors and Run DeepSeek Direct · 3:13" width="440" />
+      </a><br />
+      <strong>Ep2 · Fix Janitor AI Proxy Errors &amp; Run DeepSeek Direct · 3:13</strong><br />
+      <sub>Diagnose 401/404/429 and missing <code>/v1</code> paths in 10 seconds locally, export a portable V3 card, and connect DeepSeek or OpenRouter straight on mobile.</sub><br />
+      <sub><a href="https://foreverse.app/labs/api-key-tester">API Key Tester</a> · <a href="https://foreverse.app/labs/janitor-card-convert">Janitor Converter</a> · <a href="https://foreverse.app/janitor-ai-alternative">Mobile Guide</a></sub>
+    </td>
+  </tr>
+</table>
 
-**Ep1 · How to Make a SillyTavern Character Card & Lorebook · 4:42**
-
-Build a lean V3 character card from scratch, move side world info into keyword-triggered green lorebook entries so long chats stay sharp past turn 20, run the 20-point checkup in your browser, and import the exported PNG straight into Foreverse on Android or iPhone without Termux.
-
-- Tools shown: [Card Studio](https://foreverse.app/labs/card-studio) · [Lorebook Editor](https://foreverse.app/labs/lorebook-editor) · [Card Checkup](https://foreverse.app/labs/card-checkup) · [Cost Calculator](https://foreverse.app/labs/cost-calc)
-- Official channel: [YouTube `@foreverse-app1`](https://www.youtube.com/@foreverse-app1)
+- Official channel &amp; playlist: [YouTube `@foreverse-app1`](https://www.youtube.com/@foreverse-app1) · [SillyTavern &amp; BYOK Mobile Tutorials Playlist](https://www.youtube.com/playlist?list=PLPR1CeHgrOuc)
 
 ---
 
@@ -426,7 +436,7 @@ While the Foreverse mobile app itself is closed-source, we build and maintain op
 
 </div>
 
-> **视频教程**：[角色卡与世界书制作实操（英文 · 4 分 42 秒 · YouTube）](https://www.youtube.com/watch?v=fSJHpw-zH1E) · 如不便访问 YouTube，可直接打开[在线角色卡工作台](https://foreverse.cn/zh/labs/card-studio)或阅读[手机酒馆免 Termux 图文指南](https://foreverse.cn/zh/sillytavern-android)。
+> **视频教程**：[Ep1 · 角色卡与世界书制作实操（英文 · 4 分 42 秒 · YouTube）](https://www.youtube.com/watch?v=fSJHpw-zH1E) · [Ep2 · Janitor AI 代理排错与 DeepSeek 手机直连（英文 · 3 分 13 秒 · YouTube）](https://www.youtube.com/watch?v=UPooM7H9bX4) · 如不便访问 YouTube，可直接打开[在线角色卡工作台](https://foreverse.cn/zh/labs/card-studio)、[API Key 与中转站本地测速器](https://foreverse.cn/zh/labs/api-key-tester)或阅读[手机酒馆免 Termux 图文指南](https://foreverse.cn/zh/sillytavern-android)。
 
 ### 1.1.x 中文实机界面一览
 
