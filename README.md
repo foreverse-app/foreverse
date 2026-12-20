@@ -162,29 +162,39 @@
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="50%">
       <a href="https://www.youtube.com/watch?v=fSJHpw-zH1E">
-        <img src="assets/videos/ep1-card-studio.jpg" alt="Watch Ep1 · How to Make a SillyTavern Character Card & Lorebook · 4:42" width="300" />
+        <img src="assets/videos/ep1-card-studio.jpg" alt="Watch Ep1 · How to Make a SillyTavern Character Card & Lorebook · 4:42" width="440" />
       </a><br />
       <strong>Ep1 · Character Card &amp; Green Lorebook · 4:42</strong><br />
       <sub>Build a lean V3 card, wire keyword-triggered green lorebook entries, run the 20-point checkup, and import PNG straight to mobile without Termux.</sub><br />
       <sub><a href="https://foreverse.app/labs/card-studio">Card Studio</a> · <a href="https://foreverse.app/labs/lorebook-editor">Lorebook Editor</a> · <a href="https://foreverse.app/labs/card-checkup">Card Checkup</a></sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="50%">
       <a href="https://www.youtube.com/watch?v=UPooM7H9bX4">
-        <img src="assets/videos/ep2-janitor-proxy.jpg" alt="Watch Ep2 · Janitor AI Proxy Tutorial: Fix Proxy Errors and Run DeepSeek Direct · 3:13" width="300" />
+        <img src="assets/videos/ep2-janitor-proxy.jpg" alt="Watch Ep2 · Janitor AI Proxy Tutorial: Fix Proxy Errors and Run DeepSeek Direct · 3:13" width="440" />
       </a><br />
       <strong>Ep2 · Fix Janitor AI Proxy Errors &amp; Run DeepSeek Direct · 3:13</strong><br />
       <sub>Diagnose 401/404/429 and missing <code>/v1</code> paths in 10 seconds locally, export a portable V3 card, and connect DeepSeek or OpenRouter straight on mobile.</sub><br />
       <sub><a href="https://foreverse.app/labs/api-key-tester">API Key Tester</a> · <a href="https://foreverse.app/labs/janitor-card-convert">Janitor Converter</a> · <a href="https://foreverse.app/janitor-ai-alternative">Mobile Guide</a></sub>
     </td>
-    <td align="center" width="33%">
+  </tr>
+  <tr>
+    <td align="center" width="50%">
       <a href="https://www.youtube.com/watch?v=_sL28dp48nI">
-        <img src="assets/videos/ep3-st-android.jpg" alt="Watch Ep3 · SillyTavern on Android Without Termux: 2026 DeepSeek API Full Setup · 3:54" width="300" />
+        <img src="assets/videos/ep3-st-android.jpg" alt="Watch Ep3 · SillyTavern on Android Without Termux: 2026 DeepSeek API Full Setup · 3:54" width="440" />
       </a><br />
       <strong>Ep3 · SillyTavern on Android Without Termux · 3:54</strong><br />
       <sub>Batch-import V3 PNG cards, embedded lorebooks, presets &amp; regex scripts natively on Android, connect DeepSeek + a fast utility model, and verify live cache hits.</sub><br />
       <sub><a href="https://foreverse.app/sillytavern-android">Android Guide</a> · <a href="https://foreverse.app/sillytavern-without-termux">No-Termux Compare</a> · <a href="https://foreverse.app/labs/cost-calc">Cost Calc</a></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=EGTFAv6gvCE">
+        <img src="assets/videos/ep4-byok-62-providers.jpg" alt="Watch Ep4 · Best BYOK AI Roleplay App 2026: 62 Providers and Real Cache Costs · 3:13" width="440" />
+      </a><br />
+      <strong>Ep4 · 62 BYOK Providers &amp; Prompt Cache Costs · 3:13</strong><br />
+      <sub>Compare live cached vs. uncached API pricing across 30+ providers, see why prefix caching swings 15-round roleplay bills by 2.8x, and track exact token logs on mobile.</sub><br />
+      <sub><a href="https://foreverse.app/labs/price-table">Live Price Table</a> · <a href="https://foreverse.app/labs/cache-calc">Cache Calculator</a> · <a href="https://foreverse.app/roleplay-app-bring-your-own-api-key">BYOK Guide</a></sub>
     </td>
   </tr>
 </table>
@@ -444,7 +454,7 @@ While the Foreverse mobile app itself is closed-source, we build and maintain op
 
 </div>
 
-> **视频教程**：[Ep1 · 角色卡与世界书制作实操（4:42 · YouTube）](https://www.youtube.com/watch?v=fSJHpw-zH1E) · [Ep2 · Janitor AI 代理排错与 DeepSeek 直连（3:13 · YouTube）](https://www.youtube.com/watch?v=UPooM7H9bX4) · [Ep3 · 安卓免 Termux 玩酒馆与 DeepSeek 完整配置（3:54 · YouTube）](https://www.youtube.com/watch?v=_sL28dp48nI) · 如不便访问 YouTube，可直接打开[在线角色卡工作台](https://foreverse.cn/zh/labs/card-studio)、[API Key 与中转站本地测速器](https://foreverse.cn/zh/labs/api-key-tester)或阅读[手机酒馆免 Termux 图文指南](https://foreverse.cn/zh/sillytavern-android)。
+> **视频教程**：[Ep1 · 角色卡与世界书制作实操（4:42）](https://www.youtube.com/watch?v=fSJHpw-zH1E) · [Ep2 · Janitor AI 代理排错与 DeepSeek 直连（3:13）](https://www.youtube.com/watch?v=UPooM7H9bX4) · [Ep3 · 安卓免 Termux 玩酒馆与 DeepSeek 配置（3:54）](https://www.youtube.com/watch?v=_sL28dp48nI) · [Ep4 · 62 家 BYOK 省钱与缓存成本实算（3:13）](https://www.youtube.com/watch?v=EGTFAv6gvCE) · 如不便访问 YouTube，可直接打开[在线角色卡工作台](https://foreverse.cn/zh/labs/card-studio)、[API 实时价目表与缓存计算器](https://foreverse.cn/zh/labs/cache-calc)或阅读[手机酒馆免 Termux 图文指南](https://foreverse.cn/zh/sillytavern-android)。
 
 ### 1.1.x 中文实机界面一览
 
