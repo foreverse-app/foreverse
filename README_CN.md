@@ -163,6 +163,7 @@
 - **Ep2 · Janitor AI 代理排错与 DeepSeek 手机直连（英文 · 3 分 13 秒 · YouTube）**：[前往 YouTube 观看](https://www.youtube.com/watch?v=UPooM7H9bX4) · 免费纯本地工具：[API Key 与中转站测速器](https://foreverse.cn/zh/labs/api-key-tester)
 - **Ep3 · 安卓免 Termux 玩酒馆与 DeepSeek API 完整配置（英文 · 3 分 54 秒 · YouTube）**：[前往 YouTube 观看](https://www.youtube.com/watch?v=_sL28dp48nI) · 图文指南：[安卓免 Termux 手机酒馆指南](https://foreverse.cn/zh/sillytavern-android)
 - **Ep4 · 62 家 BYOK 模型省钱与提示词缓存成本实算（英文 · 3 分 13 秒 · YouTube）**：[前往 YouTube 观看](https://www.youtube.com/watch?v=EGTFAv6gvCE) · 免费纯本地工具：[提示词缓存省钱计算器](https://foreverse.cn/zh/labs/cache-calc)
+- **Ep5 · 酒馆 RPG 状态栏与正则美化零代码制作教程（英文 · 2 分 55 秒 · YouTube）**：[前往 YouTube 观看](https://www.youtube.com/watch?v=ed27YKkDZ8w) · 免费纯本地工具：[状态栏可视化制作器](https://foreverse.cn/zh/labs/status-bar-maker)
 - 官方频道：[YouTube `@foreverse-app1`](https://www.youtube.com/@foreverse-app1) · 如不便访问 YouTube，可直接阅读[手机酒馆免 Termux 图文指南](https://foreverse.cn/zh/sillytavern-android)。
 
 ---

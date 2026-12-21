@@ -197,6 +197,16 @@
       <sub><a href="https://foreverse.app/labs/price-table">Live Price Table</a> · <a href="https://foreverse.app/labs/cache-calc">Cache Calculator</a> · <a href="https://foreverse.app/roleplay-app-bring-your-own-api-key">BYOK Guide</a></sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="https://www.youtube.com/watch?v=ed27YKkDZ8w">
+        <img src="assets/videos/ep5-status-bar-maker.jpg" alt="Watch Ep5 · SillyTavern Status Bar and Regex Tutorial: Custom HUD With No Coding · 2:55" width="440" />
+      </a><br />
+      <strong>Ep5 · SillyTavern Status Bar &amp; Regex HUD (No Coding) · 2:55</strong><br />
+      <sub>Design RPG status bars, mini-phone panels &amp; collapsible thinking blocks visually in your browser, test capture groups offline, and import regex JSON straight to mobile.</sub><br />
+      <sub><a href="https://foreverse.app/labs/status-bar-maker">Status Bar Maker</a> · <a href="https://foreverse.app/labs/regex-tester">Regex Tester</a> · <a href="https://foreverse.app/labs/card-skins">Card Skins</a></sub>
+    </td>
+  </tr>
 </table>
 
 - Official channel &amp; playlist: [YouTube `@foreverse-app1`](https://www.youtube.com/@foreverse-app1) · [SillyTavern &amp; BYOK Mobile Tutorials Playlist](https://www.youtube.com/playlist?list=PLPR1CeHgrOuc)
