@@ -198,7 +198,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center" colspan="2">
+    <td align="center" width="50%">
       <a href="https://www.youtube.com/watch?v=ed27YKkDZ8w">
         <img src="assets/videos/ep5-status-bar-maker.jpg" alt="Watch Ep5 · SillyTavern Status Bar and Regex Tutorial: Custom HUD With No Coding · 2:55" width="440" />
       </a><br />
@@ -206,10 +206,18 @@
       <sub>Design RPG status bars, mini-phone panels &amp; collapsible thinking blocks visually in your browser, test capture groups offline, and import regex JSON straight to mobile.</sub><br />
       <sub><a href="https://foreverse.app/labs/status-bar-maker">Status Bar Maker</a> · <a href="https://foreverse.app/labs/regex-tester">Regex Tester</a> · <a href="https://foreverse.app/labs/card-skins">Card Skins</a></sub>
     </td>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=TbPnfEzyYoE">
+        <img src="assets/videos/ep6-zh-st-android.jpg" alt="观看 Ep6 · 2026 手机玩酒馆免 Termux 完整教程（中文）· 4:26" width="440" />
+      </a><br />
+      <strong>Ep6 · 手机免 Termux 玩酒馆完整教程（中文）· 4:26</strong><br />
+      <sub>Full Chinese walkthrough: build V3 cards &amp; green lorebooks in browser, batch-import cards, presets &amp; regex HUD skins on Android, and connect DeepSeek directly with live cache logs.</sub><br />
+      <sub><a href="https://foreverse.app/zh/sillytavern-android">中文指南</a> · <a href="https://foreverse.app/zh/labs/card-studio">制卡工坊</a> · <a href="https://foreverse.app/zh/labs/lorebook-editor">世界书编辑器</a></sub>
+    </td>
   </tr>
 </table>
 
-- Official channel &amp; playlist: [YouTube `@foreverse-app1`](https://www.youtube.com/@foreverse-app1) · [SillyTavern &amp; BYOK Mobile Tutorials Playlist](https://www.youtube.com/playlist?list=PLPR1CeHgrOuc)
+- Official channel &amp; playlists: [YouTube `@foreverse-app1`](https://www.youtube.com/@foreverse-app1) · [SillyTavern &amp; BYOK Mobile Tutorials (EN)](https://www.youtube.com/playlist?list=PLPR1CeHgrOuc) · [中文教程合集：手机免 Termux 玩酒馆](https://www.youtube.com/playlist?list=PLYwRr5AmLebw)
 
 ---
 
@@ -464,7 +472,7 @@ While the Foreverse mobile app itself is closed-source, we build and maintain op
 
 </div>
 
-> **视频教程**：[Ep1 · 角色卡与世界书制作实操（4:42）](https://www.youtube.com/watch?v=fSJHpw-zH1E) · [Ep2 · Janitor AI 代理排错与 DeepSeek 直连（3:13）](https://www.youtube.com/watch?v=UPooM7H9bX4) · [Ep3 · 安卓免 Termux 玩酒馆与 DeepSeek 配置（3:54）](https://www.youtube.com/watch?v=_sL28dp48nI) · [Ep4 · 62 家 BYOK 省钱与缓存成本实算（3:13）](https://www.youtube.com/watch?v=EGTFAv6gvCE) · 如不便访问 YouTube，可直接打开[在线角色卡工作台](https://foreverse.cn/zh/labs/card-studio)、[API 实时价目表与缓存计算器](https://foreverse.cn/zh/labs/cache-calc)或阅读[手机酒馆免 Termux 图文指南](https://foreverse.cn/zh/sillytavern-android)。
+> **视频教程**：[Ep6 · 手机免 Termux 玩酒馆完整中文教程（4:26）](https://www.youtube.com/watch?v=TbPnfEzyYoE) · [Ep1 · 角色卡与世界书制作实操（4:42）](https://www.youtube.com/watch?v=fSJHpw-zH1E) · [Ep2 · Janitor AI 代理排错与 DeepSeek 直连（3:13）](https://www.youtube.com/watch?v=UPooM7H9bX4) · [Ep3 · 安卓免 Termux 玩酒馆与 DeepSeek 配置（3:54）](https://www.youtube.com/watch?v=_sL28dp48nI) · [Ep4 · 62 家 BYOK 省钱与缓存成本实算（3:13）](https://www.youtube.com/watch?v=EGTFAv6gvCE) · [Ep5 · 酒馆 RPG 状态栏与正则美化零代码制作（2:55）](https://www.youtube.com/watch?v=ed27YKkDZ8w) · 如不便访问 YouTube，可直接打开[在线角色卡工作台](https://foreverse.cn/zh/labs/card-studio)、[API 实时价目表与缓存计算器](https://foreverse.cn/zh/labs/cache-calc)或阅读[手机酒馆免 Termux 图文指南](https://foreverse.cn/zh/sillytavern-android)。
 
 ### 1.1.x 中文实机界面一览
 
