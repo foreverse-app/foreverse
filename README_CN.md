@@ -165,6 +165,8 @@
 - **Ep4 · 62 家 BYOK 模型省钱与提示词缓存成本实算（英文 · 3 分 13 秒 · YouTube）**：[前往 YouTube 观看](https://www.youtube.com/watch?v=EGTFAv6gvCE) · 免费纯本地工具：[提示词缓存省钱计算器](https://foreverse.cn/zh/labs/cache-calc)
 - **Ep5 · 酒馆 RPG 状态栏与正则美化零代码制作教程（英文 · 2 分 55 秒 · YouTube）**：[前往 YouTube 观看](https://www.youtube.com/watch?v=ed27YKkDZ8w) · 免费纯本地工具：[状态栏可视化制作器](https://foreverse.cn/zh/labs/status-bar-maker)
 - **Ep6 · 2026 手机玩酒馆免 Termux 完整教程：角色卡、世界书、正则状态栏与 DeepSeek 直连（中文 · 4 分 26 秒 · YouTube）**：[前往 YouTube 观看](https://www.youtube.com/watch?v=TbPnfEzyYoE) · 图文与工具：[安卓免 Termux 手机酒馆指南](https://foreverse.cn/zh/sillytavern-android) · [世界书编辑器](https://foreverse.cn/zh/labs/lorebook-editor)
+- **Ep7 · Janitor AI 宕机备份与迁移手机教程：本地导出 V3 卡并直连 DeepSeek（英文 · 2 分 01 秒 · YouTube）**：[前往 YouTube 观看](https://www.youtube.com/watch?v=EWbgd4JdCOc) · 免费纯本地工具：[JanitorAI 角色卡转换器](https://foreverse.cn/zh/labs/janitor-card-convert)
+- **Ep8 · iPhone 免电脑玩 SillyTavern（2026）：运行 V3 角色卡、世界书与 DeepSeek（英文 · 2 分 01 秒 · YouTube）**：[前往 YouTube 观看](https://www.youtube.com/watch?v=rb7qBZubKxo) · 免费纯本地工具：[角色卡体检器](https://foreverse.cn/zh/labs/card-checkup) · [世界书编辑器](https://foreverse.cn/zh/labs/lorebook-editor)
 - 官方频道与合集：[YouTube `@foreverse-app1`](https://www.youtube.com/@foreverse-app1) · [中文教程播放列表](https://www.youtube.com/playlist?list=PLYwRr5AmLebw) · 如不便访问 YouTube，可直接阅读[手机酒馆免 Termux 图文指南](https://foreverse.cn/zh/sillytavern-android)。
 
 ---

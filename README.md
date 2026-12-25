@@ -215,6 +215,24 @@
       <sub><a href="https://foreverse.app/zh/sillytavern-android">中文指南</a> · <a href="https://foreverse.app/zh/labs/card-studio">制卡工坊</a> · <a href="https://foreverse.app/zh/labs/lorebook-editor">世界书编辑器</a></sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=EWbgd4JdCOc">
+        <img src="assets/videos/ep7-janitor-backup.jpg" alt="Watch Ep7 · Janitor AI Down or Outage? Back Up & Move Your Characters to Mobile (2026) · 2:01" width="440" />
+      </a><br />
+      <strong>Ep7 · Janitor AI Outage? Back Up &amp; Move Bots to Mobile · 2:01</strong><br />
+      <sub>Map Janitor AI character fields into portable CCv3 PNG/JSON cards locally in your browser with estimated token counts, import to Android or iPhone, and connect DeepSeek or OpenRouter directly.</sub><br />
+      <sub><a href="https://foreverse.app/labs/janitor-card-convert">Janitor Converter</a> · <a href="https://foreverse.app/labs/api-key-tester">API Key Tester</a> · <a href="https://foreverse.app/janitor-ai-alternative">Backup Guide</a></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=rb7qBZubKxo">
+        <img src="assets/videos/ep8-st-iphone.jpg" alt="Watch Ep8 · SillyTavern on iPhone (2026): Run V3 Cards, Lorebooks & DeepSeek Without a PC · 2:01" width="440" />
+      </a><br />
+      <strong>Ep8 · SillyTavern on iPhone Without a PC (2026) · 2:01</strong><br />
+      <sub>Pre-check V3 PNG/JSON/<code>.charx</code> cards and green lorebook triggers offline in your browser, then run cards natively on iPhone with DeepSeek and 62 built-in BYOK presets—no PC server needed.</sub><br />
+      <sub><a href="https://foreverse.app/sillytavern-iphone">iPhone Guide</a> · <a href="https://foreverse.app/labs/card-checkup">Card Checkup</a> · <a href="https://foreverse.app/labs/lorebook-editor">Lorebook Editor</a></sub>
+    </td>
+  </tr>
 </table>
 
 - Official channel &amp; playlists: [YouTube `@foreverse-app1`](https://www.youtube.com/@foreverse-app1) · [SillyTavern &amp; BYOK Mobile Tutorials (EN)](https://www.youtube.com/playlist?list=PLPR1CeHgrOuc) · [中文教程合集：手机免 Termux 玩酒馆](https://www.youtube.com/playlist?list=PLYwRr5AmLebw)
@@ -472,7 +490,7 @@ While the Foreverse mobile app itself is closed-source, we build and maintain op
 
 </div>
 
-> **视频教程**：[Ep6 · 手机免 Termux 玩酒馆完整中文教程（4:26）](https://www.youtube.com/watch?v=TbPnfEzyYoE) · [Ep1 · 角色卡与世界书制作实操（4:42）](https://www.youtube.com/watch?v=fSJHpw-zH1E) · [Ep2 · Janitor AI 代理排错与 DeepSeek 直连（3:13）](https://www.youtube.com/watch?v=UPooM7H9bX4) · [Ep3 · 安卓免 Termux 玩酒馆与 DeepSeek 配置（3:54）](https://www.youtube.com/watch?v=_sL28dp48nI) · [Ep4 · 62 家 BYOK 省钱与缓存成本实算（3:13）](https://www.youtube.com/watch?v=EGTFAv6gvCE) · [Ep5 · 酒馆 RPG 状态栏与正则美化零代码制作（2:55）](https://www.youtube.com/watch?v=ed27YKkDZ8w) · 如不便访问 YouTube，可直接打开[在线角色卡工作台](https://foreverse.cn/zh/labs/card-studio)、[API 实时价目表与缓存计算器](https://foreverse.cn/zh/labs/cache-calc)或阅读[手机酒馆免 Termux 图文指南](https://foreverse.cn/zh/sillytavern-android)。
+> **视频教程**：[Ep6 · 手机免 Termux 玩酒馆完整中文教程（4:26）](https://www.youtube.com/watch?v=TbPnfEzyYoE) · [Ep1 · 角色卡与世界书制作实操（4:42）](https://www.youtube.com/watch?v=fSJHpw-zH1E) · [Ep2 · Janitor AI 代理排错与 DeepSeek 直连（3:13）](https://www.youtube.com/watch?v=UPooM7H9bX4) · [Ep3 · 安卓免 Termux 玩酒馆与 DeepSeek 配置（3:54）](https://www.youtube.com/watch?v=_sL28dp48nI) · [Ep4 · 62 家 BYOK 省钱与缓存成本实算（3:13）](https://www.youtube.com/watch?v=EGTFAv6gvCE) · [Ep5 · 酒馆 RPG 状态栏与正则美化零代码制作（2:55）](https://www.youtube.com/watch?v=ed27YKkDZ8w) · [Ep7 · Janitor AI 宕机备份与迁移手机教程（2:01）](https://www.youtube.com/watch?v=EWbgd4JdCOc) · [Ep8 · iPhone 免电脑玩 SillyTavern V3 卡与 DeepSeek（2:01）](https://www.youtube.com/watch?v=rb7qBZubKxo) · 如不便访问 YouTube，可直接打开[在线角色卡工作台](https://foreverse.cn/zh/labs/card-studio)、[API 实时价目表与缓存计算器](https://foreverse.cn/zh/labs/cache-calc)或阅读[手机酒馆免 Termux 图文指南](https://foreverse.cn/zh/sillytavern-android)。
 
 ### 1.1.x 中文实机界面一览
 
